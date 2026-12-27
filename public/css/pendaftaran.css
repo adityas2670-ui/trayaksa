@@ -1,0 +1,840 @@
+
+/* =========================================
+   Trayaksa - INFORMASI & PENDAFTARAN
+   Tema Merah Trans Banyumas + Gold
+========================================= */
+
+:root {
+    --reg-primary: #B4232F;
+    --reg-primary-dark: #941C27;
+    --reg-primary-deep: #681B27;
+    --reg-red-soft: #F9EDEC;
+    --reg-gold: #D9A441;
+    --reg-gold-light: #FFD27B;
+    --reg-text: #302629;
+    --reg-muted: #74666A;
+    --reg-border: #F0DFDF;
+    --reg-white: #FFFFFF;
+    --reg-page: #FFFEFD;
+}
+
+/* =========================================
+   HERO PENDAFTARAN
+========================================= */
+
+.registration-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 145px 0 115px;
+    color: var(--reg-white);
+    background:
+        radial-gradient(
+            circle at 78% 35%,
+            rgba(255, 210, 123, .19),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 10% 100%,
+            rgba(255, 255, 255, .09),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #681B27 0%,
+            #941C27 45%,
+            #B4232F 75%,
+            #CC493E 100%
+        );
+}
+
+/* Pola dekoratif hero */
+.registration-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    pointer-events: none;
+    opacity: .16;
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(255,255,255,.7) 1px,
+            transparent 1.5px
+        );
+    background-size: 27px 27px;
+    mask-image: linear-gradient(
+        90deg,
+        transparent,
+        black 75%
+    );
+}
+
+/* Ornamen lengkung */
+.registration-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: 9%;
+    top: 50%;
+    width: 390px;
+    height: 390px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    box-shadow:
+        0 0 0 28px rgba(255,255,255,.035),
+        0 0 0 58px rgba(255,255,255,.025);
+    pointer-events: none;
+}
+
+.registration-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.registration-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    animation: registrationFadeUp .8s ease both;
+}
+
+.registration-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 17px;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 50px;
+    color: var(--reg-gold-light);
+    background: rgba(255,255,255,.09);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.registration-label i {
+    color: var(--reg-gold-light);
+}
+
+.registration-hero h1 {
+    max-width: 700px;
+    margin-bottom: 22px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -.8px;
+}
+
+.registration-hero h1 span {
+    display: block;
+    width: fit-content;
+    margin-top: 5px;
+    color: var(--reg-gold-light);
+}
+
+.registration-hero p {
+    max-width: 630px;
+    margin-bottom: 32px;
+    color: rgba(255,255,255,.82);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.registration-hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 9px;
+    color: var(--reg-primary-dark);
+    background: #FFFFFF;
+    box-shadow: 0 8px 22px rgba(0,0,0,.12);
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.registration-hero-button:hover {
+    color: var(--reg-primary-deep);
+    border-color: var(--reg-gold-light);
+    background: linear-gradient(
+        110deg,
+        #FFE7A8,
+        var(--reg-gold-light)
+    );
+    box-shadow: 0 12px 28px rgba(0,0,0,.17);
+    transform: translateY(-3px);
+}
+
+.registration-hero-button i {
+    transition: transform .3s ease;
+}
+
+.registration-hero-button:hover i {
+    transform: translate(3px, 3px);
+}
+
+/* Dekorasi lingkaran hero */
+
+.registration-decoration {
+    position: absolute;
+    z-index: 0;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.registration-decoration-one {
+    top: -145px;
+    right: -100px;
+    width: 390px;
+    height: 390px;
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,.025),
+        0 0 0 55px rgba(255,255,255,.02);
+}
+
+.registration-decoration-two {
+    right: 28%;
+    bottom: -175px;
+    width: 250px;
+    height: 250px;
+    border-color: rgba(255,210,123,.22);
+}
+
+/* =========================================
+   PILIHAN PROGRAM
+========================================= */
+
+.registration-program-section {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0 100px;
+    background:
+        radial-gradient(
+            circle at 0% 20%,
+            rgba(180,35,47,.045),
+            transparent 25%
+        ),
+        var(--reg-page);
+}
+
+/* Garis dekoratif di atas section */
+.registration-program-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 110px;
+    height: 4px;
+    border-radius: 0 0 10px 10px;
+    background: linear-gradient(
+        90deg,
+        var(--reg-primary),
+        var(--reg-gold)
+    );
+    transform: translateX(-50%);
+}
+
+.registration-section-heading {
+    position: relative;
+    max-width: 680px;
+    margin: 0 auto 50px;
+}
+
+.section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 13px;
+    color: var(--reg-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.section-eyebrow::before,
+.section-eyebrow::after {
+    content: "";
+    width: 20px;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--reg-gold);
+}
+
+.registration-section-heading h2 {
+    margin-bottom: 14px;
+    color: var(--reg-text);
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.registration-section-heading p {
+    max-width: 610px;
+    margin: 0 auto;
+    color: var(--reg-muted);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* =========================================
+   KARTU PROGRAM
+========================================= */
+
+.program-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    height: 100%;
+    padding: 32px;
+    border: 1px solid var(--reg-border);
+    border-radius: 17px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 30px rgba(91, 30, 39, .045);
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+/* Aksen garis bagian atas kartu */
+.program-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        var(--reg-primary),
+        var(--reg-gold)
+    );
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .35s ease;
+}
+
+/* Ornamen lingkaran kartu */
+.program-card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -65px;
+    right: -65px;
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: var(--reg-red-soft);
+    opacity: .55;
+    transition: transform .4s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-7px);
+    border-color: #E7B9B9;
+    box-shadow: 0 18px 42px rgba(91, 30, 39, .11);
+}
+
+.program-card:hover::before {
+    transform: scaleX(1);
+}
+
+.program-card:hover::after {
+    transform: scale(1.3);
+}
+
+/* Bagian atas kartu */
+
+.program-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 27px;
+}
+
+.program-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid #F0D5D5;
+    border-radius: 15px;
+    color: var(--reg-primary);
+    background: linear-gradient(
+        145deg,
+        #FFF5F3,
+        #F9E7E6
+    );
+    font-size: 26px;
+    transition: .3s ease;
+}
+
+.program-card:hover .program-icon {
+    color: #FFFFFF;
+    border-color: var(--reg-primary);
+    background: linear-gradient(
+        135deg,
+        var(--reg-primary),
+        var(--reg-primary-dark)
+    );
+    transform: rotate(-5deg);
+}
+
+.program-number {
+    color: #E8DADA;
+    font-family: var(--font-heading);
+    font-size: 34px;
+    font-weight: 800;
+}
+
+/* Identitas program */
+
+.program-category {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--reg-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.program-card h3 {
+    margin-bottom: 14px;
+    color: var(--reg-text);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.program-card p {
+    min-height: 105px;
+    margin-bottom: 0;
+    color: var(--reg-muted);
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.program-divider {
+    height: 1px;
+    margin: 22px 0;
+    background: linear-gradient(
+        90deg,
+        #EADADA,
+        transparent
+    );
+}
+
+/* Keunggulan program */
+
+.program-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 13px;
+    color: #55474A;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.program-benefit i {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: #27845A;
+    font-size: 14px;
+}
+
+/* Tombol program */
+
+.program-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 28px;
+    padding: 13px 17px;
+    border: 1px solid var(--reg-primary);
+    border-radius: 9px;
+    color: var(--reg-primary);
+    background: #FFFFFF;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.program-button::after {
+    content: "\F138";
+    font-family: "bootstrap-icons";
+    font-size: 16px;
+    transition: transform .3s ease;
+}
+
+.program-button:hover {
+    color: #FFFFFF;
+    border-color: var(--reg-primary);
+    background: linear-gradient(
+        110deg,
+        var(--reg-primary),
+        var(--reg-primary-dark)
+    );
+    box-shadow: 0 7px 17px rgba(180,35,47,.2);
+}
+
+.program-button:hover::after {
+    transform: translateX(4px);
+}
+
+/* Aksen khusus kartu Magang */
+
+.program-card-magang::before {
+    background: linear-gradient(
+        90deg,
+        var(--reg-gold),
+        #F0C66F
+    );
+}
+
+.program-card-magang .program-icon {
+    color: #A36E16;
+    border-color: #F1E1BD;
+    background: linear-gradient(
+        145deg,
+        #FFF9E9,
+        #FDF0CE
+    );
+}
+
+.program-card-magang:hover .program-icon {
+    color: #FFFFFF;
+    border-color: #B9862F;
+    background: linear-gradient(
+        135deg,
+        #D9A441,
+        #B9862F
+    );
+}
+
+.program-card-magang .program-category {
+    color: #A36E16;
+}
+
+.program-card-magang .program-button {
+    color: #A36E16;
+    border-color: #D9A441;
+}
+
+.program-card-magang .program-button:hover {
+    color: #5C3D0D;
+    border-color: #E5B650;
+    background: linear-gradient(
+        110deg,
+        #F4D27F,
+        #FFD27B
+    );
+    box-shadow: 0 7px 17px rgba(217,164,65,.2);
+}
+
+/* =========================================
+   INFORMASI PROGRAM
+========================================= */
+
+.registration-information-section {
+    position: relative;
+    padding: 90px 0;
+    background: #FFFFFF;
+}
+
+.program-information {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 28px;
+    margin-bottom: 20px;
+    border: 1px solid var(--reg-border);
+    border-radius: 15px;
+    background: #FFFFFF;
+    scroll-margin-top: 110px;
+    transition: .3s ease;
+}
+
+.program-information:hover {
+    border-color: #E7B9B9;
+    box-shadow: 0 10px 28px rgba(91,30,39,.07);
+    transform: translateY(-3px);
+}
+
+.program-information-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    border: 1px solid #F0D5D5;
+    border-radius: 13px;
+    color: var(--reg-primary);
+    background: var(--reg-red-soft);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.program-information h3 {
+    margin-bottom: 8px;
+    color: var(--reg-text);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.program-information p {
+    margin-bottom: 0;
+    color: var(--reg-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.information-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-left: auto;
+    color: var(--reg-muted);
+    font-size: 12px;
+}
+
+/* =========================================
+   ANIMASI
+========================================= */
+
+@keyframes registrationFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .registration-hero {
+        padding: 135px 0 95px;
+    }
+
+    .registration-hero::after {
+        right: -150px;
+        opacity: .7;
+    }
+
+    .program-card {
+        padding: 27px;
+    }
+
+    .program-card p {
+        min-height: 125px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+    .registration-hero {
+        padding: 125px 0 80px;
+    }
+
+    .registration-hero::after {
+        top: auto;
+        right: -160px;
+        bottom: -180px;
+        width: 300px;
+        height: 300px;
+        transform: none;
+    }
+
+    .registration-hero h1 {
+        font-size: 36px;
+    }
+
+    .registration-hero p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .registration-program-section,
+    .registration-information-section {
+        padding: 65px 0;
+    }
+
+    .registration-section-heading {
+        margin-bottom: 35px;
+    }
+
+    .registration-section-heading h2 {
+        font-size: 27px;
+    }
+
+    .registration-section-heading p {
+        font-size: 13px;
+    }
+
+    .program-card {
+        padding: 25px;
+    }
+
+    .program-card p {
+        min-height: auto;
+    }
+
+    .program-information {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 22px;
+    }
+
+    .program-information > div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .information-status {
+        width: 100%;
+        margin-left: 70px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE HP KECIL
+========================================= */
+
+@media (max-width: 520px) {
+    .registration-hero {
+        padding: 115px 0 70px;
+    }
+
+    .registration-label {
+        padding: 8px 12px;
+        margin-bottom: 20px;
+        font-size: 9px;
+    }
+
+    .registration-hero h1 {
+        font-size: 31px;
+    }
+
+    .registration-hero p {
+        font-size: 12px;
+    }
+
+    .registration-hero-button {
+        padding: 12px 17px;
+        font-size: 12px;
+    }
+
+    .registration-program-section,
+    .registration-information-section {
+        padding: 55px 0;
+    }
+
+    .registration-section-heading h2 {
+        font-size: 24px;
+    }
+
+    .program-card {
+        padding: 23px;
+        border-radius: 14px;
+    }
+
+    .program-card-top {
+        margin-bottom: 22px;
+    }
+
+    .program-icon {
+        width: 53px;
+        height: 53px;
+        font-size: 23px;
+    }
+
+    .program-number {
+        font-size: 29px;
+    }
+
+    .program-card h3 {
+        font-size: 20px;
+    }
+
+    .program-card p {
+        font-size: 12px;
+    }
+
+    .program-benefit {
+        font-size: 11px;
+    }
+
+    .program-button {
+        padding: 12px 14px;
+        font-size: 12px;
+    }
+
+    .program-information {
+        padding: 18px;
+    }
+
+    .program-information-number {
+        width: 45px;
+        height: 45px;
+        font-size: 17px;
+    }
+
+    .program-information h3 {
+        font-size: 16px;
+    }
+
+    .program-information p {
+        font-size: 12px;
+    }
+
+    .information-status {
+        margin-left: 60px;
+        font-size: 11px;
+    }
+}
+
+/* Kurangi animasi bagi pengguna yang memilih reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .registration-hero-content {
+        animation: none;
+    }
+
+    .program-card,
+    .program-icon,
+    .program-button,
+    .registration-hero-button,
+    .program-information {
+        transition: none;
+    }
+}

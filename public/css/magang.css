@@ -1,0 +1,1121 @@
+
+/* =====================================================
+   Trayaksa - HALAMAN INFORMASI MAGANG
+   TRANS BANYUMAS RED & GOLD THEME
+===================================================== */
+
+:root {
+    --magang-primary: #B4232F;
+    --magang-primary-hover: #941C27;
+    --magang-primary-dark: #681B27;
+    --magang-primary-soft: #F9EDEC;
+
+    --magang-gold: #D9A441;
+    --magang-gold-light: #FFD27B;
+    --magang-gold-soft: #FFF6DF;
+
+    --magang-text: #302629;
+    --magang-muted: #74666A;
+    --magang-border: #EDE0E0;
+
+    --magang-white: #FFFFFF;
+    --magang-page: #FFFEFD;
+
+    --magang-green: #21845A;
+    --magang-green-soft: #EAF5EF;
+
+    --magang-shadow: 0 8px 30px rgba(91, 30, 39, .055);
+    --magang-shadow-hover: 0 16px 38px rgba(91, 30, 39, .11);
+}
+
+/* =====================================================
+   HALAMAN UTAMA
+===================================================== */
+
+.info-page {
+    position: relative;
+    min-height: 75vh;
+    padding: 145px 0 85px;
+    overflow-x: clip;
+
+    background:
+        radial-gradient(
+            circle at 0% 15%,
+            rgba(180, 35, 47, .045),
+            transparent 23%
+        ),
+        radial-gradient(
+            circle at 100% 55%,
+            rgba(217, 164, 65, .055),
+            transparent 25%
+        ),
+        var(--magang-page);
+}
+
+.info-container {
+    position: relative;
+    z-index: 1;
+    width: min(1140px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.info-page *,
+.info-page *::before,
+.info-page *::after {
+    box-sizing: border-box;
+}
+
+/* =====================================================
+   TOMBOL KEMBALI
+===================================================== */
+
+.btn-kembali-magang {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 16px;
+    margin-bottom: 25px;
+
+    border: 1px solid var(--magang-border);
+    border-radius: 9px;
+
+    color: var(--magang-primary);
+    background: var(--magang-white);
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        color .2s ease,
+        background .2s ease,
+        border-color .2s ease;
+}
+
+.btn-kembali-magang:hover {
+    color: #FFFFFF;
+    background: var(--magang-primary);
+    border-color: var(--magang-primary);
+}
+
+.btn-kembali-magang i {
+    font-size: 15px;
+}
+
+/* =====================================================
+   HEADER HALAMAN
+===================================================== */
+
+.info-header {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto 45px;
+    text-align: center;
+    animation: magangFadeUp .65s ease both;
+}
+
+.info-header::before {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        var(--magang-primary),
+        var(--magang-gold)
+    );
+}
+
+.info-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--magang-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.info-header h1 {
+    margin-bottom: 15px;
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.info-header p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--magang-muted);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* =====================================================
+   KARTU INFORMASI UMUM
+===================================================== */
+
+.info-card {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid var(--magang-border);
+    border-radius: 17px;
+    background: var(--magang-white);
+    box-shadow: var(--magang-shadow);
+    transition: .3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--magang-shadow-hover);
+}
+
+.info-card-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    min-width: 58px;
+    height: 58px;
+    border-radius: 15px;
+    font-size: 25px;
+}
+
+.blue-icon {
+    color: var(--magang-primary);
+    background: var(--magang-primary-soft);
+}
+
+.yellow-icon {
+    color: #A36E16;
+    background: var(--magang-gold-soft);
+}
+
+.green-icon {
+    color: var(--magang-green);
+    background: var(--magang-green-soft);
+}
+
+.card-label {
+    display: block;
+    margin: 8px 0 10px;
+    color: var(--magang-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.info-card h2 {
+    margin-bottom: 12px;
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.info-card p {
+    margin-bottom: 0;
+    color: var(--magang-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.info-notice {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 16px;
+    margin-top: 22px;
+
+    border: 1px solid #F0DEB7;
+    border-radius: 10px;
+    color: #78541A;
+    background: var(--magang-gold-soft);
+
+    font-size: 13px;
+}
+
+.info-notice i {
+    flex-shrink: 0;
+    color: var(--magang-gold);
+    font-size: 18px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.info-grid .info-card {
+    min-height: 230px;
+}
+
+/* =====================================================
+   KARTU INFORMASI PENERIMAAN MAGANG
+===================================================== */
+
+.admission-card {
+    position: relative;
+    isolation: isolate;
+    display: block;
+    width: 100%;
+    padding: 30px;
+    margin-bottom: 27px;
+    overflow: hidden;
+
+    color: #FFFFFF;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 19px;
+
+    background:
+        radial-gradient(
+            circle at 95% 0%,
+            rgba(255,210,123,.19),
+            transparent 30%
+        ),
+        linear-gradient(
+            120deg,
+            #681B27 0%,
+            #941C27 48%,
+            #B4232F 100%
+        );
+
+    box-shadow: 0 14px 35px rgba(104, 27, 39, .15);
+}
+
+.admission-card::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    opacity: .13;
+    pointer-events: none;
+
+    background-image: radial-gradient(
+        circle,
+        rgba(255,255,255,.8) 1px,
+        transparent 1.5px
+    );
+
+    background-size: 25px 25px;
+
+    mask-image: linear-gradient(
+        90deg,
+        transparent,
+        black 100%
+    );
+}
+
+.admission-card::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -145px;
+    right: -65px;
+    width: 300px;
+    height: 300px;
+
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,.035),
+        0 0 0 52px rgba(255,255,255,.025);
+
+    pointer-events: none;
+}
+
+/* Header kartu */
+
+.admission-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 19px;
+    width: 100%;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,.17);
+}
+
+.admission-main-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 16px;
+
+    color: var(--magang-primary-dark);
+    background: linear-gradient(
+        145deg,
+        #FFF8E8,
+        #FFD27B
+    );
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+    font-size: 27px;
+}
+
+.admission-header-content {
+    position: relative;
+    z-index: 1;
+}
+
+.admission-header-content > span {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--magang-gold-light);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.admission-header-content h3 {
+    margin-bottom: 0;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.admission-header-content p {
+    margin: 8px 0 0;
+    color: rgba(255,255,255,.76);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   INFORMASI PESERTA
+===================================================== */
+
+.admission-information {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 25px;
+    padding: 29px 5px 25px;
+}
+
+.admission-info-item {
+    position: relative;
+    min-width: 0;
+    padding: 4px 12px 4px 0;
+}
+
+.admission-info-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    right: 0;
+    width: 1px;
+    height: calc(100% - 8px);
+    background: rgba(255,255,255,.16);
+}
+
+.admission-info-item > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 13px;
+    border-radius: 11px;
+
+    color: var(--magang-gold-light);
+    background: rgba(255,255,255,.11);
+    font-size: 19px;
+}
+
+.admission-info-item h4 {
+    margin-bottom: 8px;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.admission-info-item p {
+    margin: 0;
+    color: rgba(255,255,255,.77);
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* Catatan informasi */
+
+.admission-information-note {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    padding: 14px 16px;
+
+    border: 1px solid rgba(255,210,123,.2);
+    border-radius: 10px;
+    background: rgba(255,255,255,.09);
+}
+
+.admission-information-note i {
+    flex-shrink: 0;
+    color: var(--magang-gold-light);
+    font-size: 17px;
+}
+
+.admission-information-note p {
+    margin: 0;
+    color: rgba(255,255,255,.85);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   PERSYARATAN DAN KETENTUAN MAGANG
+===================================================== */
+
+.pkl-detail-wrapper {
+    position: relative;
+    padding: 12px 27px;
+
+    border: 1px solid var(--magang-border);
+    border-radius: 18px;
+
+    background: #FFFFFF;
+    box-shadow: var(--magang-shadow);
+}
+
+.pkl-detail-item {
+    padding: 25px 0;
+}
+
+.pkl-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 51px;
+    height: 51px;
+    margin-bottom: 15px;
+
+    border: 1px solid transparent;
+    border-radius: 14px;
+    font-size: 22px;
+}
+
+.icon-document {
+    color: var(--magang-primary);
+    border-color: #F0D5D5;
+    background: linear-gradient(
+        145deg,
+        #FFF4F3,
+        #F9E4E3
+    );
+}
+
+.icon-rules {
+    color: #A36E16;
+    border-color: #F1E1BD;
+    background: linear-gradient(
+        145deg,
+        #FFF9E9,
+        #FDF0CE
+    );
+}
+
+.pkl-detail-label {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--magang-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+}
+
+.pkl-detail-item h3 {
+    margin-bottom: 10px;
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.pkl-detail-item > p {
+    max-width: 650px;
+    margin-bottom: 15px;
+    color: var(--magang-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================================
+   TOMBOL COLLAPSE
+===================================================== */
+
+.pkl-detail-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+
+    border: none;
+    color: var(--magang-primary);
+    background: transparent;
+
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+
+    transition: color .2s ease, gap .2s ease;
+}
+
+.pkl-detail-button:hover {
+    gap: 15px;
+    color: var(--magang-primary-hover);
+}
+
+.pkl-detail-button i {
+    transition: transform .2s ease;
+}
+
+.pkl-detail-button[aria-expanded="true"] i {
+    transform: rotate(90deg);
+}
+
+/* Pembatas */
+
+.pkl-detail-divider {
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        var(--magang-border),
+        transparent
+    );
+}
+
+/* =====================================================
+   COLLAPSE BOOTSTRAP - TANPA ANIMASI
+   ID DISESUAIKAN DENGAN BLADE MAGANG
+===================================================== */
+
+/*
+   Bootstrap menggunakan class .collapsing ketika
+   konten sedang dibuka atau ditutup.
+
+   Aturan ini menghilangkan transisi tinggi elemen,
+   sehingga konten langsung tampil atau menghilang.
+*/
+
+.info-page #detailPersyaratanMagang.collapsing,
+.info-page #detailKetentuanMagang.collapsing {
+    transition: none !important;
+    transition-property: none !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+    animation: none !important;
+}
+
+/* Pastikan tidak ada animasi pada konten di dalamnya */
+
+.info-page #detailPersyaratanMagang .pkl-expanded-content,
+.info-page #detailKetentuanMagang .pkl-expanded-content {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+/* Tampilan isi collapse */
+
+.pkl-expanded-content {
+    padding: 24px;
+    margin-top: 18px;
+
+    border: 1px solid #F0E3E3;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #FFF9F8,
+        #FFFFFF
+    );
+
+    animation: none !important;
+}
+
+.pkl-expanded-content h4 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 13px;
+
+    color: var(--magang-text);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.pkl-expanded-content h4:not(:first-child) {
+    margin-top: 23px;
+}
+
+.pkl-expanded-content h4::before {
+    content: "";
+    width: 4px;
+    height: 17px;
+    border-radius: 5px;
+
+    background: linear-gradient(
+        180deg,
+        var(--magang-primary),
+        var(--magang-gold)
+    );
+}
+
+.pkl-expanded-content ul {
+    padding-left: 21px;
+    margin-bottom: 20px;
+}
+
+.pkl-expanded-content li {
+    padding-left: 4px;
+    margin-bottom: 9px;
+
+    color: var(--magang-muted);
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+.pkl-expanded-content li::marker {
+    color: var(--magang-primary);
+}
+
+.pkl-expanded-content li strong {
+    color: var(--magang-text);
+    font-weight: 700;
+}
+
+.pkl-expanded-content li small {
+    color: #94868A;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.pkl-expanded-content > p {
+    margin: 0;
+    color: var(--magang-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.pkl-detail-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+
+    border: 1px solid #F0DEB7;
+    border-radius: 9px;
+
+    color: #78541A;
+    background: var(--magang-gold-soft);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.pkl-detail-note i {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* =====================================================
+   CTA PENGAJUAN MAGANG
+===================================================== */
+
+.magang-registration-cta {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    padding: 30px;
+    margin-top: 27px;
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 17px;
+
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(255,210,123,.19),
+            transparent 28%
+        ),
+        linear-gradient(
+            110deg,
+            #681B27,
+            #941C27 65%,
+            #B4232F
+        );
+
+    box-shadow: 0 12px 30px rgba(104,27,39,.13);
+}
+
+.magang-registration-cta::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -100px;
+    right: -45px;
+    width: 230px;
+    height: 230px;
+
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 25px rgba(255,255,255,.035),
+        0 0 0 50px rgba(255,255,255,.025);
+
+    pointer-events: none;
+}
+
+.magang-registration-cta > div {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.magang-registration-cta h3 {
+    margin-bottom: 9px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.magang-registration-cta p {
+    margin: 0;
+    color: rgba(255,255,255,.78);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.magang-registration-cta a {
+    position: relative;
+    z-index: 1;
+
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+
+    padding: 12px 21px;
+
+    border: 1px solid var(--magang-gold-light);
+    border-radius: 9px;
+
+    color: var(--magang-primary-dark);
+    background: linear-gradient(
+        110deg,
+        #FFE7A8,
+        var(--magang-gold-light)
+    );
+
+    box-shadow: 0 7px 18px rgba(0,0,0,.12);
+
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: .3s ease;
+}
+
+.magang-registration-cta a:hover {
+    color: var(--magang-primary-dark);
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 11px 23px rgba(0,0,0,.16);
+}
+
+.magang-registration-cta a i {
+    transition: transform .25s ease;
+}
+
+.magang-registration-cta a:hover i {
+    transform: translateX(4px);
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 992px) {
+    .info-page {
+        padding-top: 135px;
+    }
+
+    .admission-information {
+        gap: 17px;
+    }
+
+    .magang-registration-cta {
+        padding: 27px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+    .info-page {
+        padding: 125px 0 60px;
+    }
+
+    .info-container {
+        width: calc(100% - 36px);
+    }
+
+    .info-header {
+        margin-bottom: 32px;
+    }
+
+    .info-header p {
+        font-size: 13px;
+    }
+
+    .admission-card {
+        padding: 23px;
+    }
+
+    .admission-information {
+        grid-template-columns: 1fr;
+        gap: 19px;
+        padding: 24px 3px;
+    }
+
+    .admission-info-item {
+        display: grid;
+        grid-template-columns: 40px 1fr;
+        column-gap: 12px;
+        align-items: center;
+
+        padding: 0 0 16px;
+        border-bottom: 1px solid rgba(255,255,255,.13);
+    }
+
+    .admission-info-item:last-child {
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+
+    .admission-info-item > i {
+        grid-row: span 2;
+        margin: 0;
+    }
+
+    .admission-info-item:not(:last-child)::after {
+        display: none;
+    }
+
+    .admission-info-item h4 {
+        margin-bottom: 4px;
+        font-size: 13px;
+    }
+
+    .admission-info-item p {
+        font-size: 11px;
+    }
+
+    .admission-header-content h3 {
+        font-size: 19px;
+    }
+
+    .pkl-detail-wrapper {
+        padding: 9px 21px;
+    }
+
+    .pkl-detail-item {
+        padding: 22px 0;
+    }
+
+    .pkl-expanded-content {
+        padding: 19px;
+    }
+
+    .magang-registration-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .magang-registration-cta h3 {
+        font-size: 19px;
+    }
+
+    .magang-registration-cta p {
+        font-size: 12px;
+    }
+
+    .magang-registration-cta a {
+        width: 100%;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-grid .info-card {
+        min-height: auto;
+    }
+
+    .info-card h2 {
+        font-size: 20px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE HP KECIL
+===================================================== */
+
+@media (max-width: 480px) {
+    .info-page {
+        padding-top: 115px;
+        padding-bottom: 45px;
+    }
+
+    .info-container {
+        width: calc(100% - 30px);
+    }
+
+    .btn-kembali-magang {
+        padding: 9px 13px;
+        margin-bottom: 20px;
+        font-size: 12px;
+    }
+
+    .info-header h1 {
+        font-size: 28px;
+    }
+
+    .info-header p {
+        font-size: 12px;
+    }
+
+    .admission-card {
+        padding: 19px;
+        border-radius: 15px;
+    }
+
+    .admission-header {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .admission-main-icon {
+        width: 53px;
+        height: 53px;
+        border-radius: 13px;
+        font-size: 23px;
+    }
+
+    .admission-header-content h3 {
+        font-size: 18px;
+    }
+
+    .admission-information-note {
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .admission-information-note p {
+        font-size: 11px;
+    }
+
+    .pkl-detail-wrapper {
+        padding: 7px 16px;
+        border-radius: 15px;
+    }
+
+    .pkl-detail-icon {
+        width: 46px;
+        height: 46px;
+    }
+
+    .pkl-detail-item h3 {
+        font-size: 18px;
+    }
+
+    .pkl-detail-item > p {
+        font-size: 12px;
+    }
+
+    .pkl-expanded-content {
+        padding: 16px;
+    }
+
+    .pkl-expanded-content li {
+        font-size: 11px;
+    }
+
+    .magang-registration-cta {
+        padding: 22px 19px;
+    }
+
+    .magang-registration-cta h3 {
+        font-size: 18px;
+    }
+
+    .magang-registration-cta a {
+        padding: 12px 16px;
+    }
+}
+
+/* =====================================================
+   AKSESIBILITAS
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .info-header {
+        animation: none !important;
+    }
+
+    .info-card,
+    .pkl-detail-button,
+    .magang-registration-cta a,
+    .btn-kembali-magang {
+        transition: none !important;
+    }
+}
+
+/* =====================================================
+   ANIMASI HEADER
+===================================================== */
+
+@keyframes magangFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

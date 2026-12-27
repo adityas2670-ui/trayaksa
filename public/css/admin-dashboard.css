@@ -1,0 +1,1136 @@
+
+/* =====================================================
+   DASHBOARD ADMIN - TRAYAKSA
+   Primary   : #153B60 (Navy)
+   Secondary : #2563EB (Blue)
+   Accent    : #F59E0B (Gold)
+   Background: #F7F9FC
+===================================================== */
+
+:root {
+    --admin-primary: #2563EB;
+    --admin-primary-hover: #1D4ED8;
+    --admin-primary-light: #DBEAFE;
+
+    --admin-navy: #153B60;
+    --admin-navy-dark: #102F4D;
+
+    --admin-background: #F7F9FC;
+    --admin-surface: #FFFFFF;
+
+    --admin-text: #334155;
+    --admin-muted: #64748B;
+    --admin-border: #E2E8F0;
+
+    --admin-accent: #F59E0B;
+    --admin-accent-light: #FEF3C7;
+
+    --admin-warning: #D97706;
+    --admin-warning-bg: #FEF3C7;
+
+    --admin-success: #16A34A;
+    --admin-success-bg: #DCFCE7;
+
+    --admin-danger: #DC2626;
+    --admin-danger-bg: #FEE2E2;
+
+    --admin-info: #2563EB;
+    --admin-info-bg: #DBEAFE;
+
+    --admin-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.06);
+
+    --admin-shadow-hover:
+        0 14px 30px rgba(15, 23, 42, 0.10);
+}
+
+/* =====================================================
+   DASHBOARD UTAMA
+===================================================== */
+
+.admin-dashboard {
+    padding: 0;
+    min-height: auto;
+}
+
+/* =====================================================
+   HEADER DASHBOARD
+===================================================== */
+
+.admin-header {
+    position: relative;
+    overflow: hidden;
+    padding: 32px;
+    margin-bottom: 28px;
+    border-radius: 22px;
+    background: linear-gradient(
+        120deg,
+        var(--admin-navy-dark),
+        var(--admin-navy),
+        #2563EB
+    );
+    color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(21, 59, 96, 0.16);
+}
+
+.admin-header::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    top: -100px;
+    right: 100px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.admin-header::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: -30px;
+    bottom: -80px;
+    border-radius: 50%;
+    background: rgba(245, 158, 11, 0.12);
+}
+
+.admin-header-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.admin-header h2 {
+    margin-bottom: 8px;
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.admin-header p {
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+}
+
+.dashboard-header-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #FCD34D;
+    font-size: 34px;
+}
+
+/* =====================================================
+   TOMBOL LOGOUT
+===================================================== */
+
+.btn-admin-logout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.btn-admin-logout:hover {
+    background: #FFFFFF;
+    color: var(--admin-navy);
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   JUDUL SECTION
+===================================================== */
+
+.admin-section-title {
+    margin-bottom: 20px;
+    color: var(--admin-navy);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* =====================================================
+   KARTU STATISTIK
+===================================================== */
+
+.stat-card {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    padding: 22px;
+    border: 1px solid var(--admin-border);
+    border-radius: 18px;
+    background: var(--admin-surface);
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.05);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--admin-shadow-hover);
+}
+
+.stat-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--stat-color);
+}
+
+.stat-card.total {
+    --stat-color: var(--admin-primary);
+    --stat-bg: var(--admin-primary-light);
+}
+
+.stat-card.waiting {
+    --stat-color: var(--admin-warning);
+    --stat-bg: var(--admin-warning-bg);
+}
+
+.stat-card.accepted {
+    --stat-color: var(--admin-success);
+    --stat-bg: var(--admin-success-bg);
+}
+
+.stat-card.rejected {
+    --stat-color: var(--admin-danger);
+    --stat-bg: var(--admin-danger-bg);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    background: var(--stat-bg);
+    color: var(--stat-color);
+    font-size: 23px;
+}
+
+.stat-label {
+    margin-bottom: 6px;
+    color: var(--admin-muted);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.stat-value {
+    margin-bottom: 0;
+    color: #0F172A;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* =====================================================
+   TABEL DAFTAR PENGAJUAN
+===================================================== */
+
+.admin-table-card {
+    overflow: hidden;
+    border: 1px solid var(--admin-border);
+    border-radius: 20px;
+    background: var(--admin-surface);
+    box-shadow: var(--admin-shadow);
+    scroll-margin-top: 95px;
+}
+
+.admin-table-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--admin-border);
+    background: #FFFFFF;
+}
+
+.admin-table-header h5 {
+    margin: 0;
+    color: var(--admin-navy);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.table-header-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+    font-size: 19px;
+}
+
+.admin-table-body {
+    padding: 20px 24px;
+}
+
+/* Tabel */
+
+.admin-table {
+    margin-bottom: 0;
+}
+
+.admin-table thead th {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--admin-border);
+    background: #EFF6FF;
+    color: var(--admin-navy);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 16px 12px;
+    border-bottom: 1px solid var(--admin-border);
+    color: var(--admin-text);
+    font-size: 14px;
+}
+
+.admin-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+    background: #F8FAFF;
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =====================================================
+   STATUS PENGAJUAN
+===================================================== */
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-menunggu {
+    background: var(--admin-warning-bg);
+    color: #92400E;
+}
+
+.status-diterima {
+    background: var(--admin-success-bg);
+    color: #166534;
+}
+
+.status-ditolak {
+    background: var(--admin-danger-bg);
+    color: #991B1B;
+}
+
+/* =====================================================
+   TOMBOL DETAIL
+===================================================== */
+
+.btn-admin-detail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 9px;
+    background: var(--admin-primary);
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.btn-admin-detail:hover {
+    background: var(--admin-primary-hover);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* =====================================================
+   EMPTY STATE
+===================================================== */
+
+.admin-empty {
+    padding: 35px 15px !important;
+    color: var(--admin-muted);
+    text-align: center;
+}
+
+.admin-empty i {
+    display: block;
+    margin-bottom: 10px;
+    color: #94A3B8;
+    font-size: 38px;
+}
+
+/* =====================================================
+   STATISTIK DAN GRAFIK
+===================================================== */
+
+.admin-chart-card,
+.admin-attention-card {
+    height: 100%;
+    padding: 24px;
+    border: 1px solid var(--admin-border);
+    border-radius: 20px;
+    background: var(--admin-surface);
+    box-shadow: var(--admin-shadow);
+}
+
+.chart-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.chart-heading h5,
+.admin-attention-card h5 {
+    margin-bottom: 4px;
+    color: var(--admin-navy);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.chart-heading p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 14px;
+}
+
+/* Grafik */
+
+.chart-item {
+    margin-bottom: 20px;
+}
+
+.chart-item:last-child {
+    margin-bottom: 0;
+}
+
+.chart-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.chart-label strong {
+    color: var(--admin-navy);
+    font-size: 13px;
+}
+
+.chart-track {
+    height: 12px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #E2E8F0;
+}
+
+.chart-bar {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.chart-bar.waiting {
+    background: linear-gradient(90deg, #F59E0B, #FBBF24);
+}
+
+.chart-bar.accepted {
+    background: linear-gradient(90deg, #16A34A, #4ADE80);
+}
+
+.chart-bar.rejected {
+    background: linear-gradient(90deg, #DC2626, #F87171);
+}
+
+/* Grafik jenis pendaftar */
+
+.chart-bar.school {
+    background: linear-gradient(90deg, #153B60, #2563EB);
+}
+
+.chart-bar.independent {
+    background: linear-gradient(90deg, #7C3AED, #A78BFA);
+}
+
+/* =====================================================
+   KARTU PERLU VERIFIKASI
+===================================================== */
+
+.admin-attention-card {
+    border-color: #FDE68A;
+    background: linear-gradient(145deg, #FFFBEB, #FFFFFF);
+}
+
+.attention-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    background: var(--admin-accent-light);
+    color: #B45309;
+    font-size: 24px;
+}
+
+.attention-number {
+    margin: 8px 0;
+    color: #B45309;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.admin-attention-card p {
+    margin-bottom: 16px;
+    color: var(--admin-muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.attention-link,
+.attention-complete {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.attention-link {
+    color: var(--admin-primary);
+    text-decoration: none;
+}
+
+.attention-link:hover {
+    color: var(--admin-primary-hover);
+    text-decoration: underline;
+}
+
+.attention-complete {
+    color: var(--admin-success);
+}
+
+/* =====================================================
+   RINGKASAN PROGRAM
+===================================================== */
+
+.program-card {
+    height: 100%;
+    padding: 24px;
+    border: 1px solid var(--admin-border);
+    border-radius: 20px;
+    background: var(--admin-surface);
+    box-shadow: var(--admin-shadow);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--admin-shadow-hover);
+}
+
+.program-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--admin-border);
+}
+
+.program-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 16px;
+    font-size: 26px;
+}
+
+.program-icon.pkl {
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+}
+
+.program-icon.magang {
+    background: var(--admin-accent-light);
+    color: #B45309;
+}
+
+.program-card-header h5 {
+    margin-bottom: 4px;
+    color: var(--admin-navy);
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.program-card-header p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 14px;
+}
+
+/* Statistik program */
+
+.program-stat {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.program-stat > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.program-stat span {
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.program-stat strong {
+    color: var(--admin-navy);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+/* Link program */
+
+.program-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--admin-primary);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: gap 0.2s ease;
+}
+
+.program-link:hover {
+    gap: 14px;
+    color: var(--admin-primary-hover);
+}
+
+/* Program belum tersedia */
+
+.program-unavailable {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    margin-top: 22px;
+    border: 1px dashed #CBD5E1;
+    border-radius: 14px;
+    background: #F8FAFC;
+}
+
+.program-unavailable > i {
+    color: #94A3B8;
+    font-size: 28px;
+}
+
+.program-unavailable strong {
+    color: #475569;
+    font-size: 15px;
+}
+
+.program-unavailable p {
+    margin: 4px 0 0;
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+/* =====================================================
+   AKSES CEPAT
+===================================================== */
+
+.quick-access-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 100%;
+    padding: 20px;
+    border: 1px solid var(--admin-border);
+    border-radius: 16px;
+    background: var(--admin-surface);
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.05);
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.quick-access-card:hover {
+    transform: translateY(-4px);
+    border-color: #93C5FD;
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.10);
+}
+
+.quick-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+    font-size: 22px;
+}
+
+.quick-access-card h6 {
+    margin-bottom: 4px;
+    color: var(--admin-navy);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.quick-access-card p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.quick-arrow {
+    margin-left: auto;
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* =====================================================
+   PENGINGAT ADMIN
+===================================================== */
+
+.reminder-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.reminder-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.reminder-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.reminder-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+    font-size: 19px;
+}
+
+.reminder-icon.warning {
+    background: var(--admin-warning-bg);
+    color: var(--admin-warning);
+}
+
+.reminder-icon.secondary {
+    background: #F1F5F9;
+    color: #64748B;
+}
+
+.reminder-icon.primary {
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+}
+
+.reminder-icon.success {
+    background: var(--admin-success-bg);
+    color: #15803D;
+}
+
+.reminder-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.reminder-content strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #1E293B;
+    font-size: 14px;
+}
+
+.reminder-content p {
+    margin: 0;
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.reminder-action {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.reminder-count {
+    color: #1E293B;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.reminder-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.reminder-links .reminder-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 11px;
+    border-radius: 7px;
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.reminder-links .reminder-link:hover {
+    background: var(--admin-primary);
+    color: #FFFFFF;
+}
+
+.reminder-link {
+    color: var(--admin-primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.reminder-link:hover {
+    color: var(--admin-primary-hover);
+}
+
+.reminder-program {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.reminder-program .reminder-count {
+    color: #1E293B;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.reminder-program .reminder-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: var(--admin-primary-light);
+    color: var(--admin-primary);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.reminder-program .reminder-link:hover {
+    background: var(--admin-primary);
+    color: #FFFFFF;
+}
+
+/* Pengingat kosong */
+
+.reminder-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+    color: var(--admin-muted);
+    text-align: center;
+}
+
+.reminder-empty i {
+    margin-bottom: 10px;
+    color: var(--admin-success);
+    font-size: 32px;
+}
+
+.reminder-empty strong {
+    color: #1E293B;
+    font-size: 15px;
+}
+
+.reminder-empty p {
+    margin: 5px 0 0;
+    font-size: 13px;
+}
+
+#pengingat-admin {
+    scroll-margin-top: 100px;
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .admin-dashboard {
+        padding-top: 25px;
+    }
+
+    .admin-header {
+        padding: 22px;
+        border-radius: 16px;
+    }
+
+    .admin-header h2 {
+        font-size: 24px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .stat-value {
+        font-size: 26px;
+    }
+
+    .admin-table-header,
+    .admin-table-body {
+        padding: 16px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 576px) {
+
+    .admin-header {
+        padding: 20px;
+    }
+
+    .admin-header h2 {
+        font-size: 22px;
+    }
+
+    .admin-header p {
+        font-size: 13px;
+    }
+
+    .dashboard-header-icon {
+        display: none;
+    }
+
+    .admin-section-title {
+        font-size: 18px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .stat-value {
+        font-size: 26px;
+    }
+
+    .admin-chart-card,
+    .admin-attention-card {
+        padding: 18px;
+    }
+
+    .chart-label {
+        font-size: 12px;
+    }
+
+    .program-card {
+        padding: 18px;
+    }
+
+    .program-stat {
+        gap: 8px;
+    }
+
+    .program-stat span {
+        font-size: 11px;
+    }
+
+    .program-stat strong {
+        font-size: 22px;
+    }
+
+    .quick-access-card {
+        padding: 15px;
+    }
+
+    .reminder-item {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .reminder-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    .reminder-content strong {
+        font-size: 13px;
+    }
+
+    .reminder-content p {
+        font-size: 12px;
+    }
+
+    .reminder-action {
+        width: 100%;
+        justify-content: flex-start;
+        padding-left: 48px;
+        gap: 10px;
+    }
+
+    .reminder-count {
+        font-size: 16px;
+    }
+
+    .reminder-program {
+        flex-wrap: wrap;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE KECIL
+===================================================== */
+
+@media (max-width: 360px) {
+
+    .admin-header {
+        padding: 16px;
+    }
+
+    .admin-header h2 {
+        font-size: 20px;
+    }
+
+    .stat-card {
+        padding: 13px;
+    }
+
+    .stat-value {
+        font-size: 23px;
+    }
+
+    .program-card {
+        padding: 15px;
+    }
+
+    .program-card-header {
+        gap: 10px;
+    }
+
+    .program-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 22px;
+    }
+
+    .program-card-header h5 {
+        font-size: 16px;
+    }
+
+    .reminder-action {
+        padding-left: 0;
+    }
+}
+
+/* =====================================================
+   AKSESIBILITAS
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .stat-card,
+    .btn-admin-logout,
+    .btn-admin-detail,
+    .program-card,
+    .program-link,
+    .quick-access-card,
+    .reminder-links .reminder-link,
+    .reminder-program .reminder-link,
+    .chart-bar {
+        transition: none;
+    }
+
+    .stat-card:hover,
+    .program-card:hover,
+    .quick-access-card:hover,
+    .btn-admin-logout:hover,
+    .btn-admin-detail:hover {
+        transform: none;
+    }
+}

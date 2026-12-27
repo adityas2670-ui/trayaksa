@@ -1,0 +1,283 @@
+
+.lokasi-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.lokasi-header,
+.lokasi-table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.lokasi-header h2,
+.lokasi-table-heading h3 {
+    margin: 0 0 6px;
+    color: #153B60;
+    font-weight: 700;
+}
+
+.lokasi-header h2 {
+    font-size: 21px;
+}
+
+.lokasi-header p,
+.lokasi-table-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.btn-tambah-lokasi,
+.btn-simpan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #1D4ED8;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-tambah-lokasi:hover,
+.btn-simpan:hover {
+    background: #1e40af;
+    color: #fff;
+}
+
+.lokasi-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.lokasi-summary-card {
+    padding: 19px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.lokasi-summary-card span {
+    display: block;
+    margin-bottom: 9px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.lokasi-summary-card strong {
+    color: #153B60;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.lokasi-table-card {
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.lokasi-table-heading {
+    padding: 20px;
+}
+
+.lokasi-table-heading h3 {
+    font-size: 16px;
+}
+
+.lokasi-table {
+    margin: 0;
+    min-width: 850px;
+}
+
+.lokasi-table thead th {
+    padding: 13px 16px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.lokasi-table tbody td {
+    padding: 15px 16px;
+    color: #475569;
+    font-size: 13px;
+    border-color: #f1f5f9;
+}
+
+.lokasi-table tbody td strong {
+    color: #153B60;
+}
+
+.kapasitas-info {
+    min-width: 100px;
+}
+
+.kapasitas-info strong {
+    font-size: 12px;
+}
+
+.kapasitas-progress {
+    height: 5px;
+    margin-top: 7px;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #e2e8f0;
+}
+
+.kapasitas-progress div {
+    height: 100%;
+    border-radius: 10px;
+    background: #1D4ED8;
+}
+
+.status-lokasi {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-lokasi.aktif {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.status-lokasi.nonaktif {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.btn-edit-lokasi {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 11px;
+    border: 1px solid #bfdbfe;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #1D4ED8;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-edit-lokasi:hover {
+    background: #dbeafe;
+}
+
+.lokasi-empty {
+    padding: 45px 20px !important;
+    text-align: center;
+}
+
+.lokasi-empty i,
+.lokasi-empty strong,
+.lokasi-empty span {
+    display: block;
+}
+
+.lokasi-empty i {
+    margin-bottom: 10px;
+    color: #94a3b8;
+    font-size: 30px;
+}
+
+.lokasi-empty strong {
+    margin-bottom: 5px;
+}
+
+.lokasi-empty span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.lokasi-modal {
+    border: none;
+    border-radius: 13px;
+}
+
+.lokasi-modal .modal-header {
+    padding: 20px 22px;
+}
+
+.lokasi-modal .modal-title {
+    color: #153B60;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.lokasi-modal .modal-header p {
+    margin: 5px 0 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.lokasi-modal .modal-body {
+    padding: 20px 22px;
+}
+
+.lokasi-modal .form-label {
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.lokasi-modal .form-label span {
+    color: #dc2626;
+}
+
+.lokasi-modal .form-control,
+.lokasi-modal .form-select {
+    padding: 10px 12px;
+    border-color: #cbd5e1;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.lokasi-modal .form-control:focus,
+.lokasi-modal .form-select:focus {
+    border-color: #1D4ED8;
+    box-shadow: 0 0 0 3px rgb(29 78 216 / 10%);
+}
+
+.lokasi-modal .modal-footer {
+    padding: 15px 22px 20px;
+}
+
+.btn-batal {
+    padding: 9px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #fff;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .lokasi-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .lokasi-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .btn-tambah-lokasi {
+        width: 100%;
+    }
+}

@@ -1,0 +1,733 @@
+.kalender-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.kalender-header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 26px 28px;
+    background: linear-gradient(135deg, #153b60, #1d4ed8);
+    border-radius: 18px;
+    color: #fff;
+}
+
+.kalender-header-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    font-size: 27px;
+}
+
+.kalender-header h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.kalender-header p {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .kalender-header {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .kalender-header-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .kalender-header h2 {
+        font-size: 17px;
+    }
+
+    .kalender-header p {
+        font-size: 12px;
+    }
+}
+/* ==============================
+   KALENDER CARD
+============================== */
+
+.kalender-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* ==============================
+   TOOLBAR
+============================== */
+
+.kalender-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.kalender-toolbar-title h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #153b60;
+    margin: 0 0 5px;
+}
+
+.kalender-toolbar-title p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+.kalender-navigation {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.kalender-nav-btn,
+.kalender-today-btn {
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #fff;
+    color: #334155;
+    transition: 0.2s ease;
+}
+
+.kalender-nav-btn {
+    width: 38px;
+}
+
+.kalender-today-btn {
+    padding: 0 14px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.kalender-nav-btn:hover,
+.kalender-today-btn:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1d4ed8;
+}
+
+/* ==============================
+   LEGEND
+============================== */
+
+.kalender-legend {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 14px 0;
+    margin-bottom: 16px;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #475569;
+}
+
+.legend-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.legend-pkl {
+    background: #2563eb;
+}
+
+.legend-magang {
+    background: #16a34a;
+}
+
+.legend-internal {
+    background: #f59e0b;
+}
+
+/* ==============================
+   GRID KALENDER
+============================== */
+
+.kalender-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 1px solid #e2e8f0;
+    border-left: 1px solid #e2e8f0;
+}
+
+.kalender-day-name {
+    padding: 13px 5px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #475569;
+    background: #f8fafc;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.kalender-date {
+    min-width: 0;
+    min-height: 125px;
+    padding: 9px;
+    background: #fff;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.kalender-date.outside-month {
+    background: #f8fafc;
+}
+
+.kalender-date.outside-month .kalender-date-number {
+    color: #cbd5e1;
+}
+
+.kalender-date-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27px;
+    height: 27px;
+    margin-bottom: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    border-radius: 50%;
+}
+
+.kalender-date.today .kalender-date-number {
+    color: #fff;
+    background: #1d4ed8;
+}
+
+/* ==============================
+   AGENDA
+============================== */
+
+.kalender-agenda-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.kalender-agenda-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    min-width: 0;
+    padding: 5px 6px;
+    border-radius: 5px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.kalender-agenda-item:hover {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.agenda-indicator {
+    flex-shrink: 0;
+    width: 6px;
+    height: 6px;
+    background: #2563eb;
+    border-radius: 50%;
+}
+
+.agenda-text {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.agenda-count {
+    flex-shrink: 0;
+    font-size: 9px;
+    font-weight: 700;
+    color: #1e40af;
+}
+
+/* ==============================
+   INFORMATION
+============================== */
+
+.kalender-information {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 13px 15px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.kalender-information i {
+    color: #2563eb;
+    font-size: 15px;
+    margin-top: 1px;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 768px) {
+    .kalender-card {
+        padding: 16px;
+    }
+
+    .kalender-date {
+        min-height: 100px;
+        padding: 6px;
+    }
+
+    .kalender-day-name {
+        font-size: 10px;
+    }
+
+    .kalender-agenda-item {
+        padding: 5px 4px;
+    }
+
+    .agenda-text {
+        font-size: 9px;
+    }
+
+    .agenda-count {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .kalender-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .kalender-toolbar-title h3 {
+        font-size: 18px;
+    }
+
+    .kalender-legend {
+        gap: 12px;
+    }
+
+    .legend-item {
+        font-size: 10px;
+    }
+
+    .kalender-date {
+        min-height: 85px;
+        padding: 4px;
+    }
+
+    .kalender-date-number {
+        width: 22px;
+        height: 22px;
+        font-size: 10px;
+        margin-bottom: 5px;
+    }
+
+    .agenda-indicator {
+        width: 5px;
+        height: 5px;
+    }
+
+    .agenda-text {
+        font-size: 8px;
+    }
+}
+.kalender-header-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+}
+
+.kalender-header-icon i {
+    display: block;
+    font-size: 28px;
+    line-height: 1;
+    color: #fff;
+}
+/* ==============================
+   RINGKASAN KALENDER
+============================== */
+
+.kalender-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.kalender-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.summary-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.summary-blue {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.summary-orange {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.summary-green {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.kalender-summary-card span {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.kalender-summary-card h3 {
+    margin: 3px 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #153b60;
+}
+
+.kalender-summary-card small {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+/* ==============================
+   DAFTAR AGENDA
+============================== */
+
+.kalender-agenda-section {
+    padding: 24px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.agenda-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.agenda-section-header h3 {
+    margin: 0 0 5px;
+    color: #153b60;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.agenda-section-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.agenda-total {
+    padding: 7px 12px;
+    border-radius: 7px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.agenda-list-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 0;
+    border-top: 1px solid #f1f5f9;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.agenda-list-item:hover {
+    background: #f8fafc;
+}
+
+.agenda-list-icon {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 19px;
+}
+
+.agenda-list-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.agenda-list-info h4 {
+    margin: 0 0 5px;
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.agenda-list-info p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+.agenda-list-info p span {
+    margin: 0 4px;
+}
+
+.agenda-list-date {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 190px;
+}
+
+.agenda-list-date span {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+.agenda-list-date strong {
+    color: #475569;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.agenda-status {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-belum_mulai {
+    color: #b45309;
+    background: #fffbeb;
+}
+
+.status-berlangsung {
+    color: #15803d;
+    background: #f0fdf4;
+}
+
+.status-selesai {
+    color: #64748b;
+    background: #f1f5f9;
+}
+
+.agenda-list-arrow {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.agenda-empty {
+    padding: 35px 15px;
+    text-align: center;
+    border-top: 1px solid #f1f5f9;
+}
+
+.agenda-empty i {
+    font-size: 32px;
+    color: #94a3b8;
+}
+
+.agenda-empty h4 {
+    margin: 10px 0 5px;
+    color: #334155;
+    font-size: 14px;
+}
+
+.agenda-empty p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+    .kalender-summary {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .agenda-list-date {
+        min-width: 150px;
+    }
+}
+
+@media (max-width: 576px) {
+    .kalender-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .kalender-agenda-section {
+        padding: 16px;
+    }
+
+    .agenda-list-item {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .agenda-list-info {
+        flex-basis: calc(100% - 55px);
+    }
+
+    .agenda-list-date {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .agenda-status {
+        font-size: 9px;
+    }
+
+    .agenda-list-arrow {
+        display: none;
+    }
+}
+
+/* ==============================
+   PEMBEDA AGENDA PKL DAN MAGANG
+============================== */
+
+.kalender-agenda-item.agenda-pkl {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.kalender-agenda-item.agenda-magang {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+.agenda-pkl .agenda-indicator {
+    background: #2563eb;
+}
+
+.agenda-magang .agenda-indicator {
+    background: #f97316;
+}
+
+/* Label program pada daftar agenda */
+
+.agenda-program-label {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: 7px;
+    padding: 4px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.agenda-program-label.label-pkl {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.agenda-program-label.label-magang {
+    background: #fff7ed;
+    color: #c2410c;
+}
+
+/* Ikon daftar agenda */
+
+.agenda-list-pkl .agenda-list-icon {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.agenda-list-magang .agenda-list-icon {
+    color: #ea580c;
+    background: #fff7ed;
+}
+/* Warna keterangan agenda kalender */
+.kalender-legend .legend-dot.legend-pkl {
+    background-color: #2563eb;
+}
+
+.kalender-legend .legend-dot.legend-magang {
+    background-color: #f97316;
+}

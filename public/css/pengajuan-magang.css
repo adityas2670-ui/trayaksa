@@ -1,0 +1,1062 @@
+
+/* =====================================================
+   Trayaksa - FORMULIR PENGAJUAN MAGANG
+   TRANS BANYUMAS RED & GOLD THEME
+===================================================== */
+
+:root {
+    --magang-primary: #B4232F;
+    --magang-primary-hover: #941C27;
+    --magang-primary-dark: #681B27;
+    --magang-primary-soft: #F9EDEC;
+
+    --magang-gold: #D9A441;
+    --magang-gold-light: #FFD27B;
+    --magang-gold-soft: #FFF6DF;
+
+    --magang-text: #302629;
+    --magang-muted: #74666A;
+    --magang-border: #EDE0E0;
+
+    --magang-white: #FFFFFF;
+    --magang-page: #FFFEFD;
+
+    --magang-shadow: 0 8px 30px rgba(91, 30, 39, .055);
+    --magang-shadow-hover: 0 14px 35px rgba(91, 30, 39, .09);
+}
+
+/* =====================================================
+   HALAMAN UTAMA
+===================================================== */
+
+.magang-form-page {
+    position: relative;
+    min-height: 100vh;
+    padding: 145px 0 80px;
+    overflow-x: clip;
+
+    background:
+        radial-gradient(
+            circle at 0% 10%,
+            rgba(180, 35, 47, .045),
+            transparent 24%
+        ),
+        radial-gradient(
+            circle at 100% 55%,
+            rgba(217, 164, 65, .055),
+            transparent 25%
+        ),
+        var(--magang-page);
+}
+
+.magang-form-page *,
+.magang-form-page *::before,
+.magang-form-page *::after {
+    box-sizing: border-box;
+}
+
+/* Menghilangkan padding Bootstrap py-5
+   agar jarak halaman lebih konsisten */
+
+.magang-form-page > .container {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* =====================================================
+   HEADER FORMULIR
+===================================================== */
+
+.magang-form-header {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.form-label-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+
+    color: var(--magang-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.form-label-top::before,
+.form-label-top::after {
+    content: "";
+    width: 22px;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--magang-gold);
+}
+
+.magang-form-header h1 {
+    margin: 0 0 13px;
+
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: clamp(29px, 4vw, 39px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.magang-form-header p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: var(--magang-muted);
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* =====================================================
+   NOTIFIKASI
+===================================================== */
+
+.magang-form-page .alert {
+    position: relative;
+    padding: 18px 45px 18px 19px;
+    margin-bottom: 23px;
+
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    box-shadow: var(--magang-shadow);
+}
+
+.magang-form-page .alert-success {
+    color: #246B4B;
+    border: 1px solid #CDE8D8;
+    background: #F0FAF4;
+}
+
+.magang-form-page .alert-success > i {
+    color: #21845A;
+}
+
+.magang-form-page .alert-success strong {
+    color: #246B4B;
+}
+
+.magang-form-page .alert-danger {
+    color: #8D2931;
+    border: 1px solid #F0CDCD;
+    background: #FFF5F4;
+}
+
+.magang-form-page .alert-danger i {
+    color: var(--magang-primary);
+}
+
+.magang-form-page .alert-danger strong {
+    color: var(--magang-primary-dark);
+}
+
+.magang-form-page .alert-danger ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.magang-form-page .alert-danger li {
+    margin-bottom: 4px;
+}
+
+.magang-form-page .alert .btn-close {
+    top: 15px;
+    right: 15px;
+    font-size: 11px;
+}
+
+/* =====================================================
+   CARD FORMULIR
+===================================================== */
+
+.magang-form-card {
+    position: relative;
+    padding: 29px;
+    margin-bottom: 22px;
+
+    border: 1px solid var(--magang-border);
+    border-radius: 17px;
+
+    background: var(--magang-white);
+    box-shadow: var(--magang-shadow);
+
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.magang-form-card:hover {
+    border-color: #E7D2D2;
+    box-shadow: var(--magang-shadow-hover);
+}
+
+/* =====================================================
+   JUDUL SETIAP BAGIAN
+===================================================== */
+
+.magang-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-number {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #F0D5D5;
+    border-radius: 12px;
+
+    color: var(--magang-primary);
+    background: linear-gradient(
+        145deg,
+        #FFF4F3,
+        #F9E4E3
+    );
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.magang-section-heading h3 {
+    margin: 1px 0 6px;
+
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.magang-section-heading p {
+    margin: 0;
+    color: var(--magang-muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =====================================================
+   LABEL DAN INPUT FORM
+===================================================== */
+
+.magang-form-card .form-label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #493A3E;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.magang-form-card .form-label span {
+    color: var(--magang-primary);
+    font-weight: 800;
+}
+
+.magang-form-card .form-control,
+.magang-form-card .form-select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 13px;
+
+    border: 1px solid #E5D8D8;
+    border-radius: 9px;
+
+    color: var(--magang-text);
+    background-color: #FFFFFF;
+
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+
+    box-shadow: none;
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease,
+        background-color .2s ease;
+}
+
+.magang-form-card textarea.form-control {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.magang-form-card .form-control::placeholder {
+    color: #B1A4A7;
+    font-size: 12px;
+}
+
+.magang-form-card .form-control:hover,
+.magang-form-card .form-select:hover {
+    border-color: #D7B7B9;
+}
+
+.magang-form-card .form-control:focus,
+.magang-form-card .form-select:focus {
+    color: var(--magang-text);
+    border-color: var(--magang-primary);
+    background-color: #FFFFFF;
+
+    box-shadow: 0 0 0 3px rgba(180, 35, 47, .09);
+    outline: none;
+}
+
+.magang-form-card .form-control:disabled,
+.magang-form-card .form-select:disabled {
+    color: #94868A;
+    background: #F8F4F4;
+}
+
+/* Input file */
+
+.magang-form-card input[type="file"].form-control {
+    min-height: auto;
+    padding: 8px;
+
+    color: var(--magang-muted);
+    background: #FFFEFD;
+
+    font-size: 12px;
+}
+
+.magang-form-card input[type="file"]::file-selector-button {
+    padding: 7px 12px;
+    margin: -1px 10px -1px -1px;
+
+    border: 1px solid #F0D5D5;
+    border-radius: 6px;
+
+    color: var(--magang-primary);
+    background: var(--magang-primary-soft);
+
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+.magang-form-card input[type="file"]::file-selector-button:hover {
+    color: #FFFFFF;
+    border-color: var(--magang-primary);
+    background: var(--magang-primary);
+}
+
+/* Teks bantuan */
+
+.magang-form-card .form-text,
+.magang-form-card small.form-text,
+.document-upload-item p {
+    display: block;
+    margin-top: 7px;
+    margin-bottom: 0;
+
+    color: #94868A;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* Validasi */
+
+.magang-form-card .form-control.is-invalid,
+.magang-form-card .form-select.is-invalid {
+    border-color: #DC3545;
+}
+
+.magang-form-card .invalid-feedback {
+    font-size: 11px;
+}
+
+/* =====================================================
+   PILIHAN JENIS PENGAJUAN
+===================================================== */
+
+.magang-type-option {
+    position: relative;
+    display: block;
+    height: 100%;
+    cursor: pointer;
+}
+
+.magang-type-option input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.magang-type-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 145px;
+    padding: 21px;
+
+    border: 1px solid #E5D8D8;
+    border-radius: 12px;
+
+    background: #FFFFFF;
+
+    transition:
+        border-color .2s ease,
+        background-color .2s ease,
+        box-shadow .2s ease,
+        transform .2s ease;
+}
+
+.magang-type-content i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+    margin-bottom: 13px;
+
+    border-radius: 11px;
+
+    color: var(--magang-primary);
+    background: var(--magang-primary-soft);
+
+    font-size: 21px;
+}
+
+.magang-type-content strong {
+    color: var(--magang-text);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.magang-type-content small {
+    margin-top: 6px;
+    color: var(--magang-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.magang-type-option:hover .magang-type-content {
+    border-color: #D7A9AC;
+    transform: translateY(-2px);
+}
+
+.magang-type-option input:checked + .magang-type-content {
+    border: 2px solid var(--magang-primary);
+    background: #FFF9F8;
+
+    box-shadow: 0 5px 17px rgba(180, 35, 47, .08);
+}
+
+.magang-type-option input:checked + .magang-type-content::after {
+    content: "\F26A";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 23px;
+    height: 23px;
+
+    border-radius: 50%;
+
+    color: #FFFFFF;
+    background: var(--magang-primary);
+
+    font-family: "bootstrap-icons";
+    font-size: 13px;
+}
+
+.magang-type-option input:focus-visible + .magang-type-content {
+    outline: 3px solid rgba(180, 35, 47, .15);
+    outline-offset: 3px;
+}
+
+/* =====================================================
+   CATATAN / INFORMASI FORM
+===================================================== */
+
+.magang-form-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    padding: 14px 16px;
+    margin-top: 20px;
+
+    border: 1px solid #F0DEB7;
+    border-radius: 10px;
+
+    color: #78541A;
+    background: var(--magang-gold-soft);
+
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+.magang-form-note i {
+    flex-shrink: 0;
+    margin-top: 1px;
+
+    color: #B17D27;
+    font-size: 17px;
+}
+
+.magang-form-note span {
+    min-width: 0;
+}
+
+/* =====================================================
+   KARTU DATA PESERTA
+===================================================== */
+
+.magang-participant-card {
+    padding: 23px;
+    margin-bottom: 18px;
+
+    border: 1px solid #EDE0E0;
+    border-radius: 13px;
+
+    background: #FFFEFD;
+
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.magang-participant-card:hover {
+    border-color: #E2CACA;
+    box-shadow: 0 5px 18px rgba(91, 30, 39, .045);
+}
+
+/* Header peserta */
+
+.participant-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding-bottom: 17px;
+    margin-bottom: 21px;
+
+    border-bottom: 1px solid #F0E6E6;
+}
+
+.participant-number {
+    display: inline-block;
+    color: var(--magang-primary);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.participant-card-header h4 {
+    margin: 5px 0 0;
+
+    color: var(--magang-text);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+/* Badge ketua kelompok */
+
+.participant-leader-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 7px 12px;
+
+    border: 1px solid #F0DEB7;
+    border-radius: 30px;
+
+    color: #855D1B;
+    background: var(--magang-gold-soft);
+
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.participant-leader-badge i {
+    color: #C08B2D;
+    font-size: 11px;
+}
+
+/* =====================================================
+   TOMBOL TAMBAH PESERTA
+===================================================== */
+
+.btn-add-participant {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 11px 16px;
+
+    border: 1px dashed #D7A9AC;
+    border-radius: 9px;
+
+    color: var(--magang-primary);
+    background: #FFF9F8;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.btn-add-participant:hover {
+    color: #FFFFFF;
+    border-color: var(--magang-primary);
+    background: var(--magang-primary);
+}
+
+.btn-add-participant i {
+    font-size: 15px;
+}
+
+/* =====================================================
+   TOMBOL HAPUS PESERTA
+===================================================== */
+
+.btn-hapus-peserta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 7px 11px;
+
+    border: 1px solid #F1CDCD;
+    border-radius: 8px;
+
+    color: #B4232F;
+    background: #FFF5F4;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.btn-hapus-peserta:hover {
+    color: #FFFFFF;
+    border-color: #B4232F;
+    background: #B4232F;
+}
+
+/* =====================================================
+   DOKUMEN PENGAJUAN
+===================================================== */
+
+.document-upload-item {
+    padding: 17px;
+    margin-bottom: 17px;
+
+    border: 1px solid #F0E5E5;
+    border-radius: 11px;
+
+    background: #FFFEFD;
+}
+
+.document-upload-item:last-child {
+    margin-bottom: 0;
+}
+
+.document-upload-item .form-label {
+    margin-bottom: 7px;
+}
+
+.document-upload-item p {
+    margin-bottom: 11px;
+}
+
+/* =====================================================
+   PERNYATAAN / PERSETUJUAN
+===================================================== */
+
+.magang-agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    color: var(--magang-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.magang-agreement .form-check-input {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+    margin: 3px 0 0;
+
+    border: 1px solid #D7B7B9;
+    border-radius: 4px;
+
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.magang-agreement .form-check-input:checked {
+    border-color: var(--magang-primary);
+    background-color: var(--magang-primary);
+}
+
+.magang-agreement .form-check-input:focus {
+    border-color: var(--magang-primary);
+    box-shadow: 0 0 0 3px rgba(180, 35, 47, .09);
+}
+
+.magang-agreement .form-check-label {
+    cursor: pointer;
+}
+
+/* =====================================================
+   TOMBOL AKSI FORM
+===================================================== */
+
+.magang-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    padding-top: 5px;
+}
+
+.btn-cancel-form,
+.btn-submit-form {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 45px;
+    padding: 12px 22px;
+
+    border-radius: 9px;
+
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition:
+        color .2s ease,
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+/* Tombol kembali */
+
+.btn-cancel-form {
+    border: 1px solid #E5D8D8;
+
+    color: var(--magang-muted);
+    background: #FFFFFF;
+}
+
+.btn-cancel-form:hover {
+    color: var(--magang-primary);
+    border-color: #D7A9AC;
+    background: #FFF9F8;
+}
+
+/* Tombol kirim */
+
+.btn-submit-form {
+    border: 1px solid var(--magang-primary);
+
+    color: #FFFFFF;
+    background: linear-gradient(
+        110deg,
+        #941C27,
+        #B4232F
+    );
+
+    box-shadow: 0 6px 16px rgba(180, 35, 47, .15);
+}
+
+.btn-submit-form:hover {
+    color: #FFFFFF;
+    border-color: var(--magang-primary-dark);
+    background: var(--magang-primary-dark);
+
+    transform: translateY(-2px);
+    box-shadow: 0 9px 20px rgba(104, 27, 39, .2);
+}
+
+.btn-submit-form i {
+    font-size: 14px;
+    transition: transform .2s ease;
+}
+
+.btn-submit-form:hover i {
+    transform: translateX(3px);
+}
+
+.btn-submit-form:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 992px) {
+    .magang-form-page {
+        padding-top: 135px;
+    }
+
+    .magang-form-card {
+        padding: 26px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+    .magang-form-page {
+        padding: 125px 0 60px;
+    }
+
+    .magang-form-header {
+        margin-bottom: 30px;
+    }
+
+    .magang-form-header p {
+        font-size: 13px;
+    }
+
+    .magang-form-card {
+        padding: 23px 20px;
+        margin-bottom: 18px;
+        border-radius: 14px;
+    }
+
+    .magang-section-heading {
+        gap: 12px;
+        margin-bottom: 21px;
+    }
+
+    .section-number {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        font-size: 12px;
+    }
+
+    .magang-section-heading h3 {
+        font-size: 16px;
+    }
+
+    .magang-section-heading p {
+        font-size: 11px;
+    }
+
+    .magang-type-content {
+        min-height: 135px;
+        padding: 17px;
+    }
+
+    .magang-participant-card {
+        padding: 19px;
+    }
+
+    .participant-card-header {
+        align-items: flex-start;
+    }
+
+    .document-upload-item {
+        padding: 14px;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE HP KECIL
+===================================================== */
+
+@media (max-width: 576px) {
+    .magang-form-page {
+        padding: 115px 0 45px;
+    }
+
+    .magang-form-page > .container {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .magang-form-header {
+        margin-bottom: 25px;
+    }
+
+    .form-label-top {
+        font-size: 10px;
+        letter-spacing: 1.4px;
+    }
+
+    .magang-form-header h1 {
+        font-size: 27px;
+    }
+
+    .magang-form-header p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .magang-form-card {
+        padding: 20px 16px;
+        border-radius: 13px;
+    }
+
+    .magang-section-heading {
+        gap: 10px;
+        margin-bottom: 19px;
+    }
+
+    .section-number {
+        width: 35px;
+        height: 35px;
+        font-size: 11px;
+    }
+
+    .magang-section-heading h3 {
+        font-size: 15px;
+    }
+
+    .magang-section-heading p {
+        font-size: 10px;
+    }
+
+    .magang-form-card .form-label {
+        font-size: 11px;
+    }
+
+    .magang-form-card .form-control,
+    .magang-form-card .form-select {
+        min-height: 42px;
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+
+    .magang-form-card textarea.form-control {
+        min-height: 82px;
+    }
+
+    .magang-type-content {
+        min-height: 125px;
+        padding: 15px;
+    }
+
+    .magang-type-content i {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .magang-type-content strong {
+        font-size: 13px;
+    }
+
+    .magang-type-content small {
+        font-size: 10px;
+    }
+
+    .magang-form-note {
+        gap: 9px;
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    .magang-participant-card {
+        padding: 16px 13px;
+    }
+
+    .participant-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 11px;
+        padding-bottom: 15px;
+        margin-bottom: 17px;
+    }
+
+    .participant-card-header h4 {
+        font-size: 14px;
+    }
+
+    .participant-leader-badge {
+        padding: 6px 10px;
+        font-size: 10px;
+    }
+
+    .btn-add-participant {
+        width: 100%;
+    }
+
+    .btn-hapus-peserta {
+        padding: 7px 10px;
+        font-size: 10px;
+    }
+
+    .document-upload-item {
+        padding: 12px;
+    }
+
+    .magang-agreement {
+        font-size: 11px;
+    }
+
+    .magang-form-actions {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .btn-cancel-form,
+    .btn-submit-form {
+        width: 100%;
+        min-height: 44px;
+        text-align: center;
+    }
+}
+
+/* =====================================================
+   AKSESIBILITAS
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .magang-form-card,
+    .magang-type-content,
+    .btn-add-participant,
+    .btn-hapus-peserta,
+    .btn-cancel-form,
+    .btn-submit-form,
+    .btn-submit-form i {
+        transition: none !important;
+        transform: none !important;
+    }
+}

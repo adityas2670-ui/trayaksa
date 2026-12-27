@@ -1,0 +1,559 @@
+
+/* =========================================
+   FAQ PAGE - Trayaksa TRANS BANYUMAS
+========================================= */
+
+.faq-page {
+    --faq-red: #B83243;
+    --faq-red-dark: #922B3A;
+    --faq-red-soft: #F9EDEF;
+    --faq-cream: #FAF7F2;
+    --faq-text: #30343B;
+    --faq-muted: #74777D;
+    --faq-border: #EAE3DC;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 100vh;
+    padding: 120px 0 90px;
+    background-color: var(--faq-cream);
+    color: var(--faq-text);
+}
+
+/* Ornamen sudut yang lembut */
+.faq-page::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 110px;
+    right: -105px;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(184, 50, 67, 0.10);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 22px rgba(184, 50, 67, 0.025),
+        0 0 0 45px rgba(184, 50, 67, 0.018);
+    pointer-events: none;
+}
+
+.faq-page::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: -90px;
+    bottom: 100px;
+    width: 230px;
+    height: 230px;
+    border: 1px solid rgba(184, 50, 67, 0.09);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 18px rgba(184, 50, 67, 0.025),
+        0 0 0 38px rgba(184, 50, 67, 0.015);
+    pointer-events: none;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.faq-header {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto 58px;
+}
+
+.faq-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 18px;
+    margin-bottom: 20px;
+    color: var(--faq-red);
+    background: var(--faq-red-soft);
+    border: 1px solid rgba(184, 50, 67, 0.10);
+    border-radius: 50px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.faq-label::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background-color: var(--faq-red);
+    border-radius: 50%;
+}
+
+.faq-title {
+    margin-bottom: 17px;
+    color: #292D35;
+    font-family: var(--font-heading);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -1.1px;
+}
+
+.faq-description {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--faq-muted);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.85;
+}
+
+/* Aksen kecil di bawah header */
+.faq-header::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin: 27px auto 0;
+    background-color: var(--faq-red);
+    border-radius: 10px;
+}
+
+/* =========================================
+   FAQ CONTENT
+========================================= */
+
+.faq-content {
+    position: relative;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+/* Setiap kategori menjadi satu panel */
+.faq-category {
+    position: relative;
+    padding: 27px 30px 30px;
+    margin-bottom: 27px;
+    background-color: #FFFFFF;
+    border: 1px solid var(--faq-border);
+    border-radius: 17px;
+    box-shadow: 0 7px 25px rgba(61, 45, 35, 0.035);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.faq-category:hover {
+    box-shadow: 0 11px 30px rgba(61, 45, 35, 0.055);
+}
+
+/* Garis aksen kategori */
+.faq-category::before {
+    content: "";
+    position: absolute;
+    top: 27px;
+    bottom: 27px;
+    left: 0;
+    width: 3px;
+    background-color: var(--faq-red);
+    border-radius: 0 5px 5px 0;
+}
+
+/* =========================================
+   CATEGORY HEADING
+========================================= */
+
+.faq-category-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 23px;
+}
+
+.faq-category-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--faq-red);
+    background-color: var(--faq-red-soft);
+    border: 1px solid rgba(184, 50, 67, 0.08);
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+/* Semua kategori menggunakan satu identitas warna */
+.faq-category-icon.orange,
+.faq-category-icon.green {
+    color: var(--faq-red);
+    background-color: var(--faq-red-soft);
+    border-color: rgba(184, 50, 67, 0.08);
+}
+
+.faq-category-heading h5 {
+    margin: 0 0 5px;
+    color: #30343B;
+    font-family: var(--font-heading);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.faq-category-heading p {
+    margin: 0;
+    color: var(--faq-muted);
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* =========================================
+   ACCORDION
+========================================= */
+
+.faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.faq-accordion .accordion-item {
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border: 1px solid #EAE6E2;
+    border-radius: 11px !important;
+    box-shadow: none;
+    transition: border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.faq-accordion .accordion-item:has(
+    .accordion-button:not(.collapsed)
+) {
+    border-color: rgba(184, 50, 67, 0.30);
+    box-shadow: 0 4px 14px rgba(184, 50, 67, 0.045);
+}
+
+.faq-accordion .accordion-button {
+    display: flex;
+    align-items: center;
+    padding: 18px 21px;
+    background-color: #FFFFFF;
+    color: #373940;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.65;
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--faq-red-dark);
+    background-color: #FDF9F8;
+    font-weight: 600;
+}
+
+.faq-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: transparent;
+}
+
+.faq-accordion .accordion-button::after {
+    width: 16px;
+    height: 16px;
+    background-size: 16px;
+    opacity: 0.75;
+}
+
+.faq-accordion .accordion-button:not(.collapsed)::after {
+    filter: none;
+}
+
+.faq-accordion .accordion-body {
+    padding: 0 21px 21px;
+    color: var(--faq-muted);
+    background-color: #FDF9F8;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+.faq-accordion .accordion-body a {
+    color: var(--faq-red);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(184, 50, 67, 0.25);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-accordion .accordion-body a:hover {
+    color: var(--faq-red-dark);
+    border-color: var(--faq-red-dark);
+}
+
+/* =========================================
+   CONTACT CTA
+========================================= */
+
+.faq-contact {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    max-width: 920px;
+    margin: 58px auto 0;
+    padding: 46px 30px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid var(--faq-border);
+    border-radius: 19px;
+    box-shadow: 0 8px 28px rgba(61, 45, 35, 0.045);
+}
+
+/* Dekorasi lingkaran di CTA */
+.faq-contact::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -100px;
+    right: -65px;
+    width: 210px;
+    height: 210px;
+    border: 1px solid rgba(184, 50, 67, 0.10);
+    border-radius: 50%;
+    box-shadow: 0 0 0 20px rgba(184, 50, 67, 0.025);
+}
+
+.faq-contact::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    bottom: -110px;
+    left: -70px;
+    width: 210px;
+    height: 210px;
+    border: 1px solid rgba(184, 50, 67, 0.09);
+    border-radius: 50%;
+}
+
+.faq-contact-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 19px;
+    color: var(--faq-red);
+    background-color: var(--faq-red-soft);
+    border: 1px solid rgba(184, 50, 67, 0.10);
+    border-radius: 15px;
+    font-size: 23px;
+}
+
+.faq-contact h3 {
+    margin-bottom: 12px;
+    color: #30343B;
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.faq-contact p {
+    max-width: 570px;
+    margin: 0 auto 24px;
+    color: var(--faq-muted);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.faq-contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 12px 24px;
+    color: #FFFFFF;
+    background-color: var(--faq-red);
+    border: 1px solid var(--faq-red);
+    border-radius: 9px;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.25s ease,
+                transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.faq-contact-button:hover {
+    color: #FFFFFF;
+    background-color: var(--faq-red-dark);
+    border-color: var(--faq-red-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(184, 50, 67, 0.17);
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 768px) {
+    .faq-page {
+        padding: 105px 0 70px;
+    }
+
+    .faq-page::before {
+        top: 100px;
+        right: -170px;
+        width: 260px;
+        height: 260px;
+    }
+
+    .faq-page::after {
+        left: -150px;
+        width: 190px;
+        height: 190px;
+    }
+
+    .faq-header {
+        margin-bottom: 42px;
+        padding: 0 12px;
+    }
+
+    .faq-title {
+        font-size: 29px;
+        letter-spacing: -0.7px;
+    }
+
+    .faq-description {
+        font-size: 14px;
+    }
+
+    .faq-category {
+        padding: 23px 20px 24px;
+        margin-bottom: 20px;
+    }
+
+    .faq-category::before {
+        top: 23px;
+        bottom: 23px;
+    }
+
+    .faq-category-heading {
+        gap: 12px;
+        margin-bottom: 19px;
+    }
+
+    .faq-category-heading h5 {
+        font-size: 15px;
+    }
+
+    .faq-category-heading p {
+        font-size: 12px;
+    }
+
+    .faq-accordion .accordion-button {
+        padding: 16px 17px;
+        font-size: 13px;
+    }
+
+    .faq-accordion .accordion-body {
+        padding: 0 17px 18px;
+        font-size: 12px;
+    }
+
+    .faq-contact {
+        margin-top: 42px;
+        padding: 38px 22px;
+    }
+
+    .faq-contact h3 {
+        font-size: 21px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+    .faq-page {
+        padding: 95px 0 55px;
+    }
+
+    .faq-label {
+        padding: 8px 15px;
+        font-size: 11px;
+    }
+
+    .faq-title {
+        font-size: 25px;
+    }
+
+    .faq-description {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+
+    .faq-header {
+        margin-bottom: 35px;
+    }
+
+    .faq-category {
+        padding: 20px 15px 19px;
+        border-radius: 13px;
+    }
+
+    .faq-category::before {
+        top: 20px;
+        bottom: 20px;
+    }
+
+    .faq-category-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 11px;
+        font-size: 18px;
+    }
+
+    .faq-category-heading {
+        gap: 11px;
+    }
+
+    .faq-category-heading h5 {
+        font-size: 14px;
+    }
+
+    .faq-category-heading p {
+        font-size: 11px;
+    }
+
+    .faq-accordion .accordion-button {
+        padding: 15px 13px;
+        font-size: 12px;
+    }
+
+    .faq-accordion .accordion-body {
+        padding: 0 13px 16px;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .faq-contact {
+        padding: 32px 18px;
+        border-radius: 15px;
+    }
+
+    .faq-contact h3 {
+        font-size: 19px;
+    }
+
+    .faq-contact p {
+        font-size: 12px;
+    }
+}

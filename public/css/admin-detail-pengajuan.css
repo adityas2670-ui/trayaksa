@@ -1,0 +1,1038 @@
+
+/* =====================================================
+   DETAIL PENGAJUAN PKL
+   MODERN ADMIN TRAYAKSA
+===================================================== */
+
+.detail-pengajuan-page {
+    --detail-primary: #2563EB;
+    --detail-primary-hover: #1D4ED8;
+    --detail-primary-light: #DBEAFE;
+
+    --detail-navy: #153B60;
+    --detail-dark: #102F4D;
+
+    --detail-accent: #F59E0B;
+    --detail-accent-light: #FEF3C7;
+
+    --detail-muted: #64748B;
+    --detail-text: #334155;
+    --detail-border: #E2E8F0;
+    --detail-bg: #F7F9FC;
+    --detail-surface: #FFFFFF;
+
+    --detail-success: #16A34A;
+    --detail-success-bg: #DCFCE7;
+
+    --detail-warning: #D97706;
+    --detail-warning-bg: #FEF3C7;
+
+    --detail-danger: #DC2626;
+    --detail-danger-bg: #FEE2E2;
+
+    width: 100%;
+    max-width: 1400px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 4px 0 28px;
+
+    font-family: 'Inter', sans-serif;
+    color: var(--detail-text);
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.detail-header {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 27px 30px;
+    margin-bottom: 25px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 17px;
+
+    background: linear-gradient(
+        120deg,
+        var(--detail-dark) 0%,
+        var(--detail-navy) 48%,
+        var(--detail-primary) 100%
+    );
+
+    color: #FFFFFF;
+
+    box-shadow: 0 7px 20px rgba(21, 59, 96, 0.16);
+}
+
+.detail-header::before {
+    content: "";
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    top: -155px;
+    right: 13%;
+
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.055);
+
+    pointer-events: none;
+}
+
+.detail-header::after {
+    content: "";
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    bottom: -130px;
+    right: -35px;
+
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.075);
+
+    pointer-events: none;
+}
+
+.detail-header-content {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.detail-header-icon {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.19);
+
+    font-size: 27px;
+    color: #FFFFFF;
+}
+
+.detail-header h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 25px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+
+    color: #FFFFFF;
+    margin: 0 0 6px;
+    line-height: 1.3;
+}
+
+.detail-header p {
+    font-size: 13px;
+    color: #DBEAFE;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* =====================================================
+   TOMBOL KEMBALI
+===================================================== */
+
+.detail-pengajuan-page .btn-back {
+    position: relative;
+    z-index: 1;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 9px;
+
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.2s ease;
+}
+
+.detail-pengajuan-page .btn-back:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: var(--detail-primary);
+
+    transform: translateY(-2px);
+}
+
+.detail-pengajuan-page .btn-back:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, 0.45);
+    outline-offset: 3px;
+}
+
+/* =====================================================
+   CARD UTAMA
+===================================================== */
+
+.detail-pengajuan-page .card {
+    position: relative;
+
+    background: var(--detail-surface);
+
+    border: 1px solid var(--detail-border) !important;
+    border-radius: 15px;
+
+    box-shadow:
+        0 2px 5px rgba(15, 23, 42, 0.025),
+        0 5px 15px rgba(15, 23, 42, 0.045) !important;
+
+    margin-bottom: 21px !important;
+
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.22s ease,
+        border-color 0.22s ease,
+        transform 0.22s ease;
+}
+
+.detail-pengajuan-page .card:hover {
+    border-color: #CBD5E1 !important;
+
+    box-shadow:
+        0 4px 9px rgba(15, 23, 42, 0.035),
+        0 9px 22px rgba(15, 23, 42, 0.065) !important;
+}
+
+.detail-pengajuan-page .card-body {
+    padding: 24px !important;
+}
+
+/* Aksen bagian atas kartu */
+
+.detail-pengajuan-page .card::before {
+    content: "";
+    display: block;
+
+    width: 100%;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        var(--detail-navy) 0%,
+        var(--detail-primary) 55%,
+        #93C5FD 100%
+    );
+}
+
+/* =====================================================
+   JUDUL CARD
+===================================================== */
+
+.detail-pengajuan-page .card h5 {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 750;
+
+    color: var(--detail-navy);
+
+    padding: 0 0 15px;
+    margin: 0 0 21px !important;
+
+    border-bottom: 1px solid var(--detail-border);
+    line-height: 1.4;
+}
+
+/* Ikon pada judul kartu */
+
+.detail-pengajuan-page .card h5 i {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: var(--detail-primary-light);
+    color: var(--detail-primary);
+
+    font-size: 17px;
+}
+
+/* =====================================================
+   INFORMASI DATA
+===================================================== */
+
+.detail-pengajuan-page .card small.text-muted {
+    display: block;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.15px;
+
+    color: var(--detail-muted) !important;
+
+    margin-bottom: 7px;
+}
+
+.detail-pengajuan-page .card .row > div > div {
+    color: #1E293B;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.65;
+
+    overflow-wrap: anywhere;
+}
+
+.detail-pengajuan-page .card .fw-semibold {
+    font-weight: 650 !important;
+}
+
+/* =====================================================
+   AREA INFORMASI DATA
+===================================================== */
+
+/* Memberikan pembeda visual pada area informasi */
+
+.detail-pengajuan-page .card .row.g-3 > div,
+.detail-pengajuan-page .card .row.g-4 > div {
+    min-width: 0;
+}
+
+/* =====================================================
+   STATUS PENGAJUAN
+===================================================== */
+
+.detail-pengajuan-page .badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 8px 13px;
+
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15px;
+    line-height: 1.3;
+}
+
+.detail-pengajuan-page .badge.bg-warning {
+    background: var(--detail-warning-bg) !important;
+    color: #B45309 !important;
+    border: 1px solid #FDE68A;
+}
+
+.detail-pengajuan-page .badge.bg-success {
+    background: var(--detail-success-bg) !important;
+    color: #15803D !important;
+    border: 1px solid #BBF7D0;
+}
+
+.detail-pengajuan-page .badge.bg-danger {
+    background: var(--detail-danger-bg) !important;
+    color: #B91C1C !important;
+    border: 1px solid #FECACA;
+}
+
+/* =====================================================
+   DATA PESERTA
+===================================================== */
+
+.detail-pengajuan-page .card .border.rounded-3.p-3 {
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #F8FAFF 0%,
+        #F1F5FB 100%
+    );
+
+    border: 1px solid #D8E3F1 !important;
+    border-radius: 12px !important;
+
+    padding: 18px !important;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.detail-pengajuan-page .card .border.rounded-3.p-3:hover {
+    background: #F3F7FF;
+    border-color: #BFD3F2 !important;
+
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.055);
+}
+
+.detail-pengajuan-page .card h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 750;
+
+    color: var(--detail-navy);
+    line-height: 1.5;
+}
+
+/* =====================================================
+   DOKUMEN
+===================================================== */
+
+.detail-pengajuan-page .bg-light {
+    background: #EFF6FF !important;
+}
+
+.detail-pengajuan-page .card .bg-light {
+    border: 1px solid #D5E5FA !important;
+    border-radius: 11px;
+}
+
+.detail-pengajuan-page .card .bg-light h6 {
+    color: var(--detail-primary);
+}
+
+/* =====================================================
+   TOMBOL UMUM DALAM CARD
+===================================================== */
+
+.detail-pengajuan-page .card .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 650;
+    line-height: 1.4;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.detail-pengajuan-page .card .btn:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, 0.18);
+    outline-offset: 2px;
+}
+
+/* Tombol utama */
+
+.detail-pengajuan-page .btn-primary {
+    background: var(--detail-primary);
+    border-color: var(--detail-primary);
+    color: #FFFFFF;
+}
+
+.detail-pengajuan-page .btn-primary:hover {
+    background: var(--detail-primary-hover);
+    border-color: var(--detail-primary-hover);
+    color: #FFFFFF;
+
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.17);
+}
+
+/* Tombol outline */
+
+.detail-pengajuan-page .btn-outline-primary {
+    color: var(--detail-primary);
+    border-color: #A9C9F5;
+    background: #EFF6FF;
+}
+
+.detail-pengajuan-page .btn-outline-primary:hover {
+    background: var(--detail-primary);
+    border-color: var(--detail-primary);
+    color: #FFFFFF;
+}
+
+/* Tombol sukses */
+
+.detail-pengajuan-page .btn-success {
+    background: var(--detail-success);
+    border-color: var(--detail-success);
+    color: #FFFFFF;
+}
+
+.detail-pengajuan-page .btn-success:hover {
+    background: #15803D;
+    border-color: #15803D;
+    color: #FFFFFF;
+}
+
+/* Tombol bahaya */
+
+.detail-pengajuan-page .btn-danger {
+    background: var(--detail-danger);
+    border-color: var(--detail-danger);
+    color: #FFFFFF;
+}
+
+.detail-pengajuan-page .btn-danger:hover {
+    background: #B91C1C;
+    border-color: #B91C1C;
+    color: #FFFFFF;
+}
+
+/* =====================================================
+   VERIFIKASI PENGAJUAN
+===================================================== */
+
+.detail-pengajuan-page .card-verifikasi {
+    border-color: #BFD3F2 !important;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 3px 8px rgba(21, 59, 96, 0.045),
+        0 8px 22px rgba(37, 99, 235, 0.065) !important;
+}
+
+.detail-pengajuan-page .card-verifikasi::before {
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        var(--detail-navy) 0%,
+        var(--detail-primary) 65%,
+        #60A5FA 100%
+    );
+}
+
+.detail-pengajuan-page .card-verifikasi .card-body {
+    background: linear-gradient(
+        180deg,
+        #F8FAFF 0%,
+        #FFFFFF 125px
+    );
+}
+
+.detail-pengajuan-page .card-verifikasi h5 {
+    color: var(--detail-navy);
+}
+
+.detail-pengajuan-page .card-verifikasi h5 i {
+    background: var(--detail-primary-light);
+    color: var(--detail-primary);
+    font-size: 20px;
+}
+
+/* Label form */
+
+.detail-pengajuan-page .form-label {
+    display: block;
+
+    color: #334155;
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+/* Input dan select */
+
+.detail-pengajuan-page .form-select,
+.detail-pengajuan-page .form-control {
+    border: 1px solid #CBD5E1;
+    border-radius: 9px;
+
+    background-color: #F8FAFC;
+
+    padding: 11px 13px;
+
+    font-family: inherit;
+    font-size: 13px;
+    color: #1E293B;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.detail-pengajuan-page .form-select:hover,
+.detail-pengajuan-page .form-control:hover {
+    border-color: #94A3B8;
+}
+
+.detail-pengajuan-page .form-select:focus,
+.detail-pengajuan-page .form-control:focus {
+    border-color: var(--detail-primary);
+    background-color: #FFFFFF;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+    outline: none;
+}
+
+.detail-pengajuan-page .form-control::placeholder {
+    color: #94A3B8;
+    opacity: 1;
+}
+
+.detail-pengajuan-page textarea.form-control {
+    resize: vertical;
+    min-height: 110px;
+    line-height: 1.6;
+}
+
+/* Tombol simpan verifikasi */
+
+.detail-pengajuan-page .card-verifikasi .btn-primary {
+    padding: 11px 19px;
+
+    box-shadow: 0 3px 9px rgba(37, 99, 235, 0.17);
+}
+
+.detail-pengajuan-page .card-verifikasi .btn-primary:hover {
+    box-shadow: 0 5px 13px rgba(37, 99, 235, 0.22);
+}
+
+/* =====================================================
+   ALERT
+===================================================== */
+
+.detail-pengajuan-page .alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+
+    border-radius: 10px;
+    border: 1px solid transparent;
+
+    padding: 13px 15px;
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.detail-pengajuan-page .alert-success {
+    background: #F0FDF4;
+    border-color: #BBF7D0;
+    color: #166534;
+}
+
+.detail-pengajuan-page .alert-warning {
+    background: #FFFBEB;
+    border-color: #FDE68A;
+    color: #92400E;
+}
+
+.detail-pengajuan-page .alert-danger {
+    background: #FEF2F2;
+    border-color: #FECACA;
+    color: #991B1B;
+}
+
+.detail-pengajuan-page .alert-info {
+    background: #EFF6FF;
+    border-color: #BFDBFE;
+    color: #1E40AF;
+}
+
+/* =====================================================
+   JADWAL RESMI PKL
+===================================================== */
+
+.jadwal-resmi-section {
+    display: none;
+
+    position: relative;
+    overflow: hidden;
+
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    padding: 21px;
+
+    background: linear-gradient(
+        145deg,
+        #EFF6FF 0%,
+        #F8FAFF 65%,
+        #F1F5FB 100%
+    );
+
+    border: 1px solid #C7DDF8;
+    border-radius: 13px;
+
+    box-shadow: 0 3px 10px rgba(37, 99, 235, 0.045);
+}
+
+.jadwal-resmi-section::before {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 4px;
+
+    background: linear-gradient(
+        180deg,
+        var(--detail-navy),
+        var(--detail-primary)
+    );
+}
+
+.jadwal-resmi-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-bottom: 19px;
+}
+
+.jadwal-resmi-header > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    background: #DBEAFE;
+    color: var(--detail-primary);
+
+    border: 1px solid #BFDBFE;
+    border-radius: 11px;
+
+    font-size: 21px;
+}
+
+.jadwal-resmi-header h6 {
+    margin: 0;
+
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 750;
+
+    color: var(--detail-navy);
+}
+
+.jadwal-resmi-header p {
+    margin: 4px 0 0;
+
+    font-size: 12px;
+    color: var(--detail-muted);
+    line-height: 1.5;
+}
+
+.jadwal-resmi-section .form-label {
+    font-weight: 700;
+    color: #334155;
+    font-size: 12px;
+}
+
+.jadwal-resmi-section .form-control {
+    border-radius: 9px;
+
+    padding: 10px 12px;
+
+    border: 1px solid #C7D2E0;
+    background: #FFFFFF;
+
+    font-size: 13px;
+}
+
+.jadwal-resmi-section .form-control:focus {
+    border-color: var(--detail-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+}
+
+/* Informasi durasi PKL */
+
+.durasi-pkl {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    margin-top: 16px;
+    padding: 12px 15px;
+
+    background: #FFFFFF;
+    border: 1px solid #D5E5FA;
+    border-radius: 9px;
+
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.5;
+}
+
+.durasi-pkl i {
+    color: var(--detail-primary);
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.durasi-pkl strong {
+    color: var(--detail-primary);
+    font-weight: 700;
+}
+
+/* =====================================================
+   RESPONSIVE TABLET
+===================================================== */
+
+@media (max-width: 991px) {
+    .detail-header {
+        padding: 23px;
+    }
+
+    .detail-header h2 {
+        font-size: 23px;
+    }
+
+    .detail-pengajuan-page .card-body {
+        padding: 21px !important;
+    }
+}
+
+/* =====================================================
+   RESPONSIVE MOBILE
+===================================================== */
+
+@media (max-width: 576px) {
+    .detail-pengajuan-page {
+        padding-bottom: 18px;
+    }
+
+    .detail-header {
+        padding: 19px;
+        border-radius: 14px;
+        gap: 15px;
+    }
+
+    .detail-header-content {
+        gap: 12px;
+    }
+
+    .detail-header-icon {
+        width: 47px;
+        height: 47px;
+        border-radius: 11px;
+        font-size: 21px;
+    }
+
+    .detail-header h2 {
+        font-size: 19px;
+    }
+
+    .detail-header p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .detail-pengajuan-page .btn-back {
+        width: 100%;
+    }
+
+    .detail-pengajuan-page .card {
+        border-radius: 12px;
+        margin-bottom: 16px !important;
+    }
+
+    .detail-pengajuan-page .card-body {
+        padding: 17px !important;
+    }
+
+    .detail-pengajuan-page .card h5 {
+        font-size: 15px;
+        gap: 9px;
+        padding-bottom: 12px;
+        margin-bottom: 17px !important;
+    }
+
+    .detail-pengajuan-page .card h5 i {
+        width: 31px;
+        height: 31px;
+        font-size: 15px;
+        border-radius: 8px;
+    }
+
+    .detail-pengajuan-page .card .border.rounded-3.p-3 {
+        padding: 14px !important;
+    }
+
+    .detail-pengajuan-page .card .row > div > div {
+        font-size: 12px;
+    }
+
+    .detail-pengajuan-page .card-verifikasi .btn-primary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .jadwal-resmi-section {
+        padding: 16px;
+        border-radius: 11px;
+    }
+
+    .jadwal-resmi-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .jadwal-resmi-header > i {
+        width: 39px;
+        height: 39px;
+        font-size: 18px;
+    }
+
+    .jadwal-resmi-header h6 {
+        font-size: 14px;
+    }
+
+    .durasi-pkl {
+        padding: 11px;
+        font-size: 11px;
+    }
+}
+
+/* =====================================================
+   ANIMASI
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .detail-pengajuan-page .card,
+    .detail-pengajuan-page .btn,
+    .detail-pengajuan-page .btn-back,
+    .detail-pengajuan-page .card .border.rounded-3.p-3 {
+        transition: none !important;
+    }
+
+    .detail-pengajuan-page .card:hover,
+    .detail-pengajuan-page .btn:hover,
+    .detail-pengajuan-page .btn-back:hover {
+        transform: none;
+    }
+}
+/* =========================
+   POPUP NOTIFIKASI ADMIN
+========================= */
+
+.admin-toast {
+    position: fixed;
+    top: 24px;
+    right: 24px;
+    z-index: 9999;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    width: min(390px, calc(100vw - 32px));
+    padding: 17px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.15);
+    animation: toastMasuk 0.3s ease;
+}
+
+.admin-toast-success {
+    border-left: 4px solid #16a34a;
+}
+
+.admin-toast-error {
+    border-left: 4px solid #dc2626;
+}
+
+.admin-toast-icon {
+    font-size: 21px;
+}
+
+.admin-toast-success .admin-toast-icon {
+    color: #16a34a;
+}
+
+.admin-toast-error .admin-toast-icon {
+    color: #dc2626;
+}
+
+.admin-toast-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-toast-content strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #153b60;
+    font-size: 13px;
+}
+
+.admin-toast-content p {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.admin-toast-close {
+    padding: 2px;
+    border: none;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.admin-toast-close:hover {
+    color: #334155;
+}
+
+@keyframes toastMasuk {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (max-width: 576px) {
+    .admin-toast {
+        top: 15px;
+        right: 16px;
+    }
+}

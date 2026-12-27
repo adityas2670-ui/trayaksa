@@ -1,0 +1,1149 @@
+
+/* =========================================================
+   FORMULIR PENGAJUAN PKL
+   Identitas visual mengikuti halaman Formulir Magang
+========================================================= */
+
+:root {
+    --pkl-primary: #B4232F;
+    --pkl-primary-hover: #941C27;
+    --pkl-primary-dark: #681B27;
+    --pkl-primary-soft: #F9EDEC;
+
+    --pkl-gold: #D9A441;
+    --pkl-gold-light: #FFD27B;
+    --pkl-gold-soft: #FFF6DF;
+
+    --pkl-text: #302629;
+    --pkl-muted: #74666A;
+    --pkl-border: #EDE0E0;
+
+    --pkl-white: #FFFFFF;
+    --pkl-page: #FFFEFD;
+
+    --pkl-shadow:
+        0 12px 35px rgba(75, 32, 38, 0.055);
+}
+
+/* =========================================================
+   HALAMAN
+========================================================= */
+
+.pkl-form-page {
+    min-height: 100vh;
+    padding: 145px 0 85px;
+    background:
+        radial-gradient(
+            circle at 8% 5%,
+            rgba(217, 164, 65, 0.09),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 95% 28%,
+            rgba(180, 35, 47, 0.045),
+            transparent 25%
+        ),
+        var(--pkl-page);
+}
+
+.pkl-form-page > .container {
+    max-width: 1000px;
+}
+
+.pkl-form-page [hidden] {
+    display: none !important;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.magang-form-header {
+    max-width: 760px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.form-label-top {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 15px;
+    margin-bottom: 16px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border: 1px solid rgba(180, 35, 47, 0.10);
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.25px;
+}
+
+.magang-form-header h1 {
+    margin: 0 0 13px;
+    color: var(--pkl-primary-dark);
+
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+}
+
+.magang-form-header p {
+    max-width: 680px;
+    margin: 0 auto;
+
+    color: var(--pkl-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   TOMBOL KEMBALI
+========================================================= */
+
+.btn-kembali-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-bottom: 23px;
+    padding: 10px 15px;
+
+    color: var(--pkl-muted);
+    background: var(--pkl-white);
+    border: 1px solid var(--pkl-border);
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 650;
+    text-decoration: none;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-kembali-form i {
+    font-size: 15px;
+}
+
+.btn-kembali-form:hover {
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border-color: rgba(180, 35, 47, 0.25);
+    transform: translateX(-3px);
+}
+
+/* =========================================================
+   NOTIFIKASI
+========================================================= */
+
+.pkl-alert {
+    margin-bottom: 22px;
+    padding: 17px 45px 17px 18px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.pkl-alert.alert-success {
+    color: #176A49;
+    background: #EDF8F2;
+    border: 1px solid #CDEBDD;
+}
+
+.pkl-alert.alert-danger {
+    color: #8C2630;
+    background: #FFF0F0;
+    border: 1px solid #F2D0D2;
+}
+
+.pkl-alert strong {
+    font-size: 14px;
+}
+
+.pkl-alert p {
+    margin-bottom: 7px;
+}
+
+.pkl-alert ul {
+    padding-left: 20px;
+}
+
+.pkl-alert .btn-close {
+    top: 13px;
+    right: 13px;
+    font-size: 11px;
+}
+
+/* =========================================================
+   KARTU FORMULIR
+========================================================= */
+
+.magang-form-card {
+    margin-bottom: 22px;
+    padding: 27px 29px;
+
+    background: var(--pkl-white);
+    border: 1px solid var(--pkl-border);
+    border-radius: 17px;
+    box-shadow: var(--pkl-shadow);
+}
+
+.magang-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid #F1E8E8;
+}
+
+.section-number {
+    display: flex;
+    flex: 0 0 43px;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border: 1px solid rgba(180, 35, 47, 0.10);
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+.magang-section-heading h3 {
+    margin: 1px 0 5px;
+    color: var(--pkl-text);
+
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.magang-section-heading p {
+    margin: 0;
+    color: var(--pkl-muted);
+
+    font-size: 12.5px;
+    line-height: 1.65;
+}
+
+/* =========================================================
+   SUBBAGIAN
+========================================================= */
+
+.pkl-subsection-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin: 25px 0 19px;
+    padding: 16px 17px;
+
+    background: #FFFAF0;
+    border: 1px solid #F3E6C9;
+    border-radius: 11px;
+}
+
+.pkl-subsection-heading > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+
+    color: #A87820;
+    background: var(--pkl-gold-soft);
+    border-radius: 9px;
+
+    font-size: 16px;
+}
+
+.pkl-subsection-heading h4 {
+    margin: 0 0 4px;
+    color: var(--pkl-text);
+
+    font-size: 13.5px;
+    font-weight: 800;
+}
+
+.pkl-subsection-heading p {
+    margin: 0;
+    color: var(--pkl-muted);
+
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   FIELDSET DINAMIS
+========================================================= */
+
+.pkl-dynamic-form {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* =========================================================
+   FORM GROUP DAN LABEL
+========================================================= */
+
+.pkl-form-group {
+    margin-bottom: 19px;
+}
+
+.pkl-form-group:last-child {
+    margin-bottom: 0;
+}
+
+.pkl-form-page .form-label,
+.pkl-form-page .pkl-form-group > label {
+    display: block;
+    margin-bottom: 8px;
+
+    color: #44373A;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.pkl-form-page .form-label span,
+.pkl-form-page .pkl-form-group > label span {
+    color: var(--pkl-primary);
+    font-weight: 800;
+}
+
+.pkl-form-page .form-control,
+.pkl-form-page .form-select {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+
+    color: var(--pkl-text);
+    background-color: #FFFEFE;
+    border: 1px solid #E7DADA;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+
+    box-shadow: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.pkl-form-page textarea.form-control {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.pkl-form-page .form-control::placeholder {
+    color: #B2A5A8;
+    opacity: 1;
+}
+
+.pkl-form-page .form-control:hover,
+.pkl-form-page .form-select:hover {
+    border-color: #D9BFC1;
+}
+
+.pkl-form-page .form-control:focus,
+.pkl-form-page .form-select:focus {
+    color: var(--pkl-text);
+    background-color: var(--pkl-white);
+    border-color: var(--pkl-primary);
+
+    box-shadow: 0 0 0 3px rgba(180, 35, 47, 0.09);
+    outline: none;
+}
+
+.pkl-form-page .form-control[type="date"] {
+    min-height: 46px;
+    color: var(--pkl-text);
+}
+
+.pkl-form-page .form-control[type="file"] {
+    min-height: auto;
+    padding: 8px;
+    background: var(--pkl-white);
+}
+
+.pkl-form-page .form-control[type="file"]::file-selector-button {
+    margin: -3px 10px -3px -3px;
+    padding: 8px 12px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border: 0;
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pkl-form-page .form-control[type="file"]::file-selector-button:hover {
+    background: #F3DDDE;
+}
+
+.pkl-form-page .text-danger {
+    display: block;
+    margin-top: 6px;
+    font-size: 11.5px;
+}
+
+/* =========================================================
+   CATATAN / INFORMASI
+========================================================= */
+
+.magang-form-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    margin-top: 19px;
+    padding: 14px 16px;
+
+    color: #8B343A;
+    background: var(--pkl-primary-soft);
+    border: 1px solid #F0DADB;
+    border-radius: 10px;
+}
+
+.magang-form-note > i {
+    flex: 0 0 auto;
+    margin-top: 1px;
+    font-size: 15px;
+}
+
+.magang-form-note p {
+    margin: 0;
+    color: inherit;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.magang-form-note.note-gold {
+    color: #80601F;
+    background: var(--pkl-gold-soft);
+    border-color: #F0E2BD;
+}
+
+/* =========================================================
+   KARTU PESERTA
+========================================================= */
+
+.pkl-participant-card {
+    margin-bottom: 17px;
+    padding: 21px;
+
+    background: #FFFEFE;
+    border: 1px solid #EDE1E1;
+    border-radius: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.pkl-participant-card:hover {
+    border-color: #E4C7C9;
+    box-shadow: 0 5px 18px rgba(75, 32, 38, 0.035);
+}
+
+.participant-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    margin-bottom: 21px;
+    padding-bottom: 15px;
+
+    border-bottom: 1px solid #F0E8E8;
+}
+
+.participant-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.participant-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border-radius: 10px;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.participant-heading h4 {
+    margin: 0 0 3px;
+    color: var(--pkl-text);
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.participant-heading p {
+    margin: 0;
+    color: var(--pkl-muted);
+
+    font-size: 11.5px;
+}
+
+/* =========================================================
+   UPLOAD DOKUMEN
+========================================================= */
+
+.pkl-upload-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 19px;
+    background: #FFFCFC;
+    border: 1px dashed #DDBFC1;
+    border-radius: 11px;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.pkl-upload-box:hover {
+    background: #FFF9F9;
+    border-color: var(--pkl-primary);
+}
+
+.upload-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+    margin-bottom: 11px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border-radius: 11px;
+
+    font-size: 20px;
+}
+
+.upload-description strong {
+    display: block;
+    margin-bottom: 4px;
+
+    color: var(--pkl-text);
+    font-size: 12.5px;
+    font-weight: 800;
+}
+
+.upload-description p {
+    margin: 0 0 13px;
+    color: var(--pkl-muted);
+
+    font-size: 11.5px;
+    line-height: 1.5;
+}
+
+.pkl-upload-box input[type="file"] {
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+
+    color: var(--pkl-muted);
+    background: var(--pkl-white);
+    border: 1px solid var(--pkl-border);
+    border-radius: 8px;
+
+    font-size: 11.5px;
+}
+
+.pkl-upload-box input[type="file"]::file-selector-button {
+    margin: -3px 10px -3px -3px;
+    padding: 8px 12px;
+
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border: 0;
+    border-radius: 6px;
+
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pkl-upload-box input[type="file"]::file-selector-button:hover {
+    background: #F3DDDE;
+}
+
+.pkl-upload-box > small {
+    display: block;
+    margin-top: 9px;
+
+    color: var(--pkl-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* =========================================================
+   TAMBAH PESERTA
+========================================================= */
+
+.btn-add-participant {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 42px;
+    padding: 10px 16px;
+
+    color: var(--pkl-primary);
+    background: #FFFAFA;
+    border: 1px dashed #D9A9AC;
+    border-radius: 9px;
+
+    font-size: 12.5px;
+    font-weight: 750;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-add-participant i {
+    font-size: 15px;
+}
+
+.btn-add-participant:hover {
+    color: var(--pkl-white);
+    background: var(--pkl-primary);
+    border-color: var(--pkl-primary);
+    transform: translateY(-1px);
+}
+
+/* =========================================================
+   HAPUS PESERTA
+========================================================= */
+
+.btn-hapus-peserta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 7px 10px;
+
+    color: #B4232F;
+    background: #FFF1F1;
+    border: 1px solid #F1D1D3;
+    border-radius: 7px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.btn-hapus-peserta:hover {
+    color: var(--pkl-white);
+    background: var(--pkl-primary);
+    border-color: var(--pkl-primary);
+}
+
+/* =========================================================
+   PERNYATAAN
+========================================================= */
+
+.magang-agreement {
+    margin: 8px 0 22px;
+    padding: 18px 20px;
+
+    background: #FFFAF0;
+    border: 1px solid #F0E3C5;
+    border-radius: 11px;
+}
+
+.magang-agreement label {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+
+    margin: 0;
+    cursor: pointer;
+}
+
+.magang-agreement input[type="checkbox"] {
+    flex: 0 0 auto;
+
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+
+    accent-color: var(--pkl-primary);
+    cursor: pointer;
+}
+
+.magang-agreement span {
+    color: #675A4A;
+    font-size: 12px;
+    line-height: 1.75;
+}
+
+/* =========================================================
+   TOMBOL AKSI FORM
+========================================================= */
+
+.magang-form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.btn-cancel-form,
+.btn-submit-form {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 47px;
+    padding: 12px 23px;
+
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 750;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-cancel-form {
+    color: var(--pkl-muted);
+    background: var(--pkl-white);
+    border: 1px solid var(--pkl-border);
+}
+
+.btn-cancel-form:hover {
+    color: var(--pkl-primary);
+    background: var(--pkl-primary-soft);
+    border-color: #E5C5C7;
+}
+
+.btn-submit-form {
+    color: var(--pkl-white);
+    background: linear-gradient(
+        135deg,
+        var(--pkl-primary),
+        var(--pkl-primary-dark)
+    );
+    border: 1px solid var(--pkl-primary);
+
+    box-shadow: 0 5px 13px rgba(180, 35, 47, 0.16);
+}
+
+.btn-submit-form i {
+    font-size: 14px;
+    transition: transform 0.2s ease;
+}
+
+.btn-submit-form:hover {
+    color: var(--pkl-white);
+    background: var(--pkl-primary-hover);
+    border-color: var(--pkl-primary-hover);
+
+    box-shadow: 0 7px 17px rgba(180, 35, 47, 0.22);
+    transform: translateY(-1px);
+}
+
+.btn-submit-form:hover i {
+    transform: translateX(3px);
+}
+
+.btn-submit-form:focus-visible,
+.btn-cancel-form:focus-visible,
+.btn-add-participant:focus-visible,
+.btn-hapus-peserta:focus-visible {
+    outline: 3px solid rgba(180, 35, 47, 0.2);
+    outline-offset: 3px;
+}
+
+.pkl-submit-note {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+
+    margin: 13px 0 0;
+
+    color: var(--pkl-muted);
+    font-size: 11.5px;
+    text-align: right;
+}
+
+.pkl-submit-note i {
+    color: #21845A;
+    font-size: 14px;
+}
+
+/* =========================================================
+   RESPONSIVE TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+    .pkl-form-page {
+        padding: 125px 0 65px;
+    }
+
+    .pkl-form-page > .container {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .magang-form-header {
+        margin-bottom: 30px;
+    }
+
+    .magang-form-header h1 {
+        font-size: 32px;
+    }
+
+    .magang-form-header p {
+        font-size: 13.5px;
+    }
+
+    .magang-form-card {
+        padding: 23px 21px;
+        border-radius: 14px;
+    }
+
+    .magang-section-heading {
+        gap: 12px;
+        margin-bottom: 21px;
+        padding-bottom: 17px;
+    }
+
+    .section-number {
+        width: 39px;
+        height: 39px;
+        flex-basis: 39px;
+        border-radius: 10px;
+        font-size: 12px;
+    }
+
+    .magang-section-heading h3 {
+        font-size: 15.5px;
+    }
+
+    .magang-section-heading p {
+        font-size: 11.5px;
+    }
+
+    .pkl-participant-card {
+        padding: 17px;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 576px) {
+    .pkl-form-page {
+        padding: 112px 0 50px;
+    }
+
+    .pkl-form-page > .container {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .magang-form-header {
+        margin-bottom: 25px;
+    }
+
+    .form-label-top {
+        padding: 7px 11px;
+        margin-bottom: 12px;
+        font-size: 9px;
+        letter-spacing: 0.9px;
+    }
+
+    .magang-form-header h1 {
+        font-size: 27px;
+        letter-spacing: -0.7px;
+    }
+
+    .magang-form-header p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .btn-kembali-form {
+        margin-bottom: 17px;
+        padding: 9px 12px;
+        font-size: 11.5px;
+    }
+
+    .magang-form-card {
+        margin-bottom: 16px;
+        padding: 19px 16px;
+        border-radius: 12px;
+    }
+
+    .magang-section-heading {
+        gap: 10px;
+        margin-bottom: 19px;
+        padding-bottom: 15px;
+    }
+
+    .section-number {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+        border-radius: 9px;
+        font-size: 11px;
+    }
+
+    .magang-section-heading h3 {
+        font-size: 14px;
+    }
+
+    .magang-section-heading p {
+        font-size: 10.5px;
+    }
+
+    .pkl-form-group {
+        margin-bottom: 16px;
+    }
+
+    .pkl-form-page .form-label,
+    .pkl-form-page .pkl-form-group > label {
+        margin-bottom: 7px;
+        font-size: 11.5px;
+    }
+
+    .pkl-form-page .form-control,
+    .pkl-form-page .form-select {
+        min-height: 43px;
+        padding: 10px 11px;
+        font-size: 12px;
+    }
+
+    .pkl-form-page textarea.form-control {
+        min-height: 82px;
+    }
+
+    .pkl-subsection-heading {
+        gap: 10px;
+        margin: 19px 0 15px;
+        padding: 13px;
+    }
+
+    .pkl-subsection-heading > i {
+        width: 31px;
+        height: 31px;
+        flex-basis: 31px;
+        font-size: 14px;
+    }
+
+    .pkl-subsection-heading h4 {
+        font-size: 12px;
+    }
+
+    .pkl-subsection-heading p {
+        font-size: 10.5px;
+    }
+
+    .magang-form-note {
+        gap: 8px;
+        margin-top: 15px;
+        padding: 12px;
+    }
+
+    .magang-form-note > i {
+        font-size: 13px;
+    }
+
+    .magang-form-note p {
+        font-size: 10.5px;
+    }
+
+    .pkl-participant-card {
+        padding: 14px;
+        border-radius: 10px;
+    }
+
+    .participant-card-header {
+        margin-bottom: 17px;
+        padding-bottom: 13px;
+    }
+
+    .participant-number {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+        font-size: 10px;
+    }
+
+    .participant-heading {
+        gap: 9px;
+    }
+
+    .participant-heading h4 {
+        font-size: 12.5px;
+    }
+
+    .participant-heading p {
+        font-size: 10px;
+    }
+
+    .btn-hapus-peserta {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .pkl-upload-box {
+        padding: 14px;
+    }
+
+    .upload-icon {
+        width: 37px;
+        height: 37px;
+        font-size: 17px;
+    }
+
+    .upload-description strong {
+        font-size: 11.5px;
+    }
+
+    .upload-description p {
+        font-size: 10.5px;
+    }
+
+    .pkl-upload-box input[type="file"] {
+        font-size: 10px;
+    }
+
+    .pkl-upload-box > small {
+        font-size: 10px;
+    }
+
+    .btn-add-participant {
+        width: 100%;
+        min-height: 42px;
+        font-size: 11.5px;
+    }
+
+    .magang-agreement {
+        margin-bottom: 18px;
+        padding: 14px;
+    }
+
+    .magang-agreement span {
+        font-size: 10.5px;
+    }
+
+    .magang-form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+        gap: 9px;
+        margin-top: 20px;
+    }
+
+    .btn-cancel-form,
+    .btn-submit-form {
+        width: 100%;
+        min-height: 44px;
+        padding: 11px 16px;
+        font-size: 11.5px;
+    }
+
+    .pkl-submit-note {
+        justify-content: center;
+        font-size: 10px;
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .pkl-alert {
+        padding: 14px 38px 14px 13px;
+        font-size: 11.5px;
+    }
+}
+
+/* =========================================================
+   LAYAR SANGAT KECIL
+========================================================= */
+
+@media (max-width: 380px) {
+    .magang-form-header h1 {
+        font-size: 24px;
+    }
+
+    .magang-form-card {
+        padding: 16px 13px;
+    }
+
+    .magang-section-heading h3 {
+        font-size: 13px;
+    }
+
+    .participant-card-header {
+        align-items: flex-start;
+    }
+
+    .btn-hapus-peserta {
+        gap: 4px;
+        font-size: 9px;
+    }
+}

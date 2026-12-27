@@ -1,0 +1,674 @@
+
+/* =========================================
+   HALAMAN PROSEDUR PENGAJUAN
+========================================= */
+
+.procedure-page {
+    background: var(--bg-page);
+    color: var(--text-main);
+    padding-top: 80px;
+}
+
+.procedure-container {
+    width: min(1120px, calc(100% - 40px));
+    margin: auto;
+}
+
+.procedure-label {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+
+/* HERO */
+
+.procedure-hero {
+    background: linear-gradient(120deg, #eff6ff, #ffffff 65%, #dbeafe);
+    padding: 75px 0 85px;
+    overflow: hidden;
+}
+
+.procedure-hero .procedure-container {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.procedure-hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.procedure-hero-content h1 span {
+    color: var(--color-primary);
+}
+
+.procedure-hero-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 570px;
+    margin-bottom: 28px;
+}
+
+.procedure-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--color-primary);
+    color: #fff;
+    padding: 13px 21px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.procedure-hero-button:hover {
+    background: var(--color-primary-hover);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+.procedure-hero-visual {
+    min-height: 300px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.procedure-visual-icon {
+    width: 210px;
+    height: 210px;
+    background: linear-gradient(145deg, #2563eb, #153b60);
+    color: #fff;
+    border-radius: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    transform: rotate(-8deg);
+    box-shadow: 0 25px 50px rgba(29, 78, 216, .2);
+}
+
+.procedure-visual-card {
+    position: absolute;
+    bottom: 5px;
+    right: 0;
+    width: 235px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid var(--border-subtle);
+    border-radius: 15px;
+    box-shadow: var(--shadow-soft);
+}
+
+.procedure-visual-card span,
+.procedure-visual-card small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+.procedure-visual-card h4 {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 7px 0 12px;
+}
+
+.procedure-progress {
+    height: 6px;
+    background: #dbeafe;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.procedure-progress span {
+    display: block;
+    width: 65%;
+    height: 100%;
+    background: var(--color-primary);
+}
+
+.procedure-floating-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 55px;
+    height: 55px;
+    background: #fff;
+    color: var(--color-primary);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    box-shadow: var(--shadow-soft);
+}
+
+
+/* SECTION UMUM */
+
+.procedure-section {
+    padding: 85px 0;
+}
+
+.procedure-section-heading {
+    max-width: 650px;
+    text-align: center;
+    margin: 0 auto 50px;
+}
+
+.procedure-section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.procedure-section-heading p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* TIMELINE */
+
+.procedure-timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.procedure-timeline::before {
+    content: "";
+    position: absolute;
+    top: 25px;
+    bottom: 25px;
+    left: 34px;
+    width: 2px;
+    background: #dbeafe;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 68px 1fr 65px;
+    align-items: start;
+    gap: 22px;
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.timeline-number {
+    width: 68px;
+    height: 68px;
+    border-radius: 18px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 800;
+    z-index: 1;
+}
+
+.timeline-content {
+    background: #fff;
+    border: 1px solid var(--border-subtle);
+    padding: 23px 25px;
+    border-radius: 15px;
+    transition: .3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.timeline-tag {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--color-primary);
+    letter-spacing: 1px;
+}
+
+.timeline-content h3 {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 9px 0;
+}
+
+.timeline-content p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.timeline-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    background: #fff;
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-primary);
+    font-size: 22px;
+}
+
+
+/* DOKUMEN */
+
+.procedure-documents {
+    background: #f1f5f9;
+    padding: 85px 0;
+}
+
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.document-card {
+    background: #fff;
+    border: 1px solid var(--border-subtle);
+    padding: 25px 22px;
+    border-radius: 16px;
+    transition: .3s ease;
+}
+
+.document-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+}
+
+.document-primary {
+    background: var(--color-navy);
+    color: #fff;
+}
+
+.document-icon {
+    width: 48px;
+    height: 48px;
+    background: #eff6ff;
+    color: var(--color-primary);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.document-primary .document-icon {
+    background: rgba(255,255,255,.15);
+    color: #fff;
+}
+
+.document-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.document-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    min-height: 90px;
+}
+
+.document-primary p {
+    color: #dbeafe;
+}
+
+.document-card > span {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--color-primary);
+    background: #eff6ff;
+    padding: 7px 11px;
+    border-radius: 20px;
+}
+
+.document-primary > span {
+    color: #fff;
+    background: rgba(255,255,255,.15);
+}
+
+.document-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    padding: 18px 20px;
+    border-radius: 12px;
+    margin-top: 28px;
+    color: #92400e;
+}
+
+.document-note i {
+    font-size: 20px;
+    margin-top: 2px;
+}
+
+.document-note p {
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* JENIS PROGRAM */
+
+.program-guide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.program-guide-card {
+    background: #fff;
+    padding: 32px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 18px;
+    transition: .3s ease;
+}
+
+.program-guide-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-5px);
+}
+
+.program-guide-magang {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+}
+
+.program-guide-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.program-guide-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    background: #eff6ff;
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.program-guide-top span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--color-primary);
+}
+
+.program-guide-card h3 {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.program-guide-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 70px;
+}
+
+.program-guide-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 23px 0;
+}
+
+.program-guide-card li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.program-guide-card li i {
+    color: var(--color-success);
+    font-size: 15px;
+}
+
+.program-guide-card > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--color-primary);
+    font-size: 13px;
+    font-weight: 800;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-subtle);
+    width: 100%;
+}
+
+
+/* TIPS */
+
+.procedure-tips {
+    padding: 55px 0;
+    background: #eff6ff;
+}
+
+.tips-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.tips-icon {
+    min-width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: var(--color-primary);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+}
+
+.tips-content h2 {
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.tips-content p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* KONTAK */
+
+.procedure-contact {
+    padding: 75px 0;
+}
+
+.procedure-contact-inner {
+    background: linear-gradient(110deg, #153b60, #1d4ed8);
+    color: #fff;
+    padding: 40px 45px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.procedure-contact-inner span {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+    color: #bfdbfe;
+}
+
+.procedure-contact-inner h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.procedure-contact-inner p {
+    font-size: 13px;
+    color: #dbeafe;
+    margin: 0;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.procedure-contact-inner a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    padding: 13px 19px;
+    border-radius: 10px;
+    background: #fff;
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s ease;
+}
+
+.procedure-contact-inner a:hover {
+    background: #dbeafe;
+    transform: translateY(-3px);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+    .document-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .procedure-hero .procedure-container {
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .procedure-page {
+        padding-top: 65px;
+    }
+
+    .procedure-hero {
+        padding: 55px 0;
+    }
+
+    .procedure-hero .procedure-container {
+        grid-template-columns: 1fr;
+    }
+
+    .procedure-hero-visual {
+        min-height: 260px;
+    }
+
+    .procedure-section,
+    .procedure-documents {
+        padding: 60px 0;
+    }
+
+    .procedure-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 48px 1fr;
+        gap: 13px;
+    }
+
+    .procedure-timeline::before {
+        left: 23px;
+    }
+
+    .timeline-number {
+        width: 48px;
+        height: 48px;
+        border-radius: 13px;
+        font-size: 14px;
+    }
+
+    .timeline-content {
+        padding: 19px;
+    }
+
+    .timeline-icon {
+        display: none;
+    }
+
+    .program-guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .procedure-contact-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .document-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .document-card p {
+        min-height: auto;
+    }
+
+    .tips-content {
+        flex-direction: column;
+    }
+
+    .procedure-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .procedure-visual-icon {
+        width: 165px;
+        height: 165px;
+        font-size: 75px;
+    }
+}
