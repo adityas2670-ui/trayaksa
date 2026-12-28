@@ -94,11 +94,11 @@
                 <span>Pengelolaan PKL</span>
             </a>
 
-            <div class="sidebar-sublink disabled">
+            {{-- <div class="sidebar-sublink disabled">
                 <i class="bi bi-clipboard-check"></i>
                 <span>Persyaratan PKL</span>
                 <small>Segera</small>
-            </div>
+            </div> --}}
 
         </div>
 
@@ -145,11 +145,11 @@
             </a>
 
             {{-- Persyaratan Magang --}}
-            <div class="sidebar-sublink disabled">
+            {{-- <div class="sidebar-sublink disabled">
                 <i class="bi bi-clipboard-check"></i>
                 <span>Persyaratan Magang</span>
                 <small>Segera</small>
-            </div>
+            </div> --}}
 
         </div>
 
